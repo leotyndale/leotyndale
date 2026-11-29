@@ -1,9 +1,10 @@
 ### 李云鹏 · Yunpeng Li (Leo Tyndale / 沐暄)
 
-北京大学软件与微电子学院 · Google Developer Expert (Android) · Mobile & Cross-Platform Architect · Author · Speaker · TCC Member
+北京大学软件与微电子学院 · Google Developer Expert (Android) · IEEE Member · Mobile & Cross-Platform Architect · Author · Speaker · TCC Member
 
 [![PKU SSM](https://img.shields.io/badge/PKU-Software_%26_Microelectronics-8C0000?style=flat-square)](https://ss.pku.edu.cn/)
 [![Android GDE](https://img.shields.io/badge/Google-Android_GDE-1f2937?style=flat-square&logo=google&logoColor=white)](https://developers.google.com/profile/u/fly)
+[![IEEE Member](https://img.shields.io/badge/IEEE-Member_(Beijing_Section)-00629B?style=flat-square&logo=ieee&logoColor=white)](https://www.ieee.org/)
 [![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories)
 [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/)
 [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/)
@@ -40,7 +41,16 @@
   </tr>
 </table>
 
-**学术背景**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/) — 个人著作《移动开发架构设计实战》亦获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)（`TP316/1100`）。
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`）· **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**：
+
+<details>
+<summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
+
+- **智能感知与识别**：[IEEE Biometrics Council](https://ieee-biometrics.org/)（生物识别）· IEEE Sensors Council（传感器）
+- **系统架构与电子设计**：IEEE Systems Council（系统工程）· [IEEE Council on Electronic Design Automation (CEDA)](https://ieee-ceda.org/)（电子设计自动化）
+- **物联网与前沿交叉**：[IEEE Council on RFID](https://ieee-rfid.org/)（射频识别）· IEEE Nanotechnology Council（纳米技术）· IEEE Council on Superconductivity（超导）· [IEEE Transportation Electrification Council](https://tec.ieee.org/)（交通电气化）
+
+</details>
 
 ### 著作、馆藏与课程
 
