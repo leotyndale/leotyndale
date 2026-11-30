@@ -1,14 +1,18 @@
 ### 李云鹏 · Yunpeng Li (Leo Tyndale / 沐暄)
 
-北京大学软件与微电子学院 · Google Developer Expert (Android) · IEEE Member · Mobile & Cross-Platform Architect · Author · Speaker · TCC Member
+北京大学软件与微电子学院 · Google Developer Expert (Android) · Sigma Xi Full Member · IEEE Member · Mobile & Cross-Platform Architect · Author · Speaker · TCC Member
 
 [![PKU SSM](https://img.shields.io/badge/PKU-Software_%26_Microelectronics-8C0000?style=flat-square)](https://ss.pku.edu.cn/)
 [![Android GDE](https://img.shields.io/badge/Google-Android_GDE-1f2937?style=flat-square&logo=google&logoColor=white)](https://developers.google.com/profile/u/fly)
+[![Sigma Xi](https://img.shields.io/badge/Sigma_Xi-Full_Member-1E3A8A?style=flat-square)](https://www.sigmaxi.org/)
 [![IEEE Member](https://img.shields.io/badge/IEEE-Member_(Beijing_Section)-00629B?style=flat-square&logo=ieee&logoColor=white)](https://www.ieee.org/)
 [![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories)
 [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/)
+[![Homepage](https://img.shields.io/badge/Profile-me.imuxuan.com-1E3A8A?style=flat-square)](https://me.imuxuan.com/)
 [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/)
 [![DevTools](https://img.shields.io/badge/Tools-Imuxuan_DevTools-059669?style=flat-square)](https://tools.imuxuan.com/)
+[![MUXUAN RECORDS](https://img.shields.io/badge/Music-MUXUAN_RECORDS-0F766E?style=flat-square)](https://music.163.com/#/artist?id=131451235)
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0009-4583-7780-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4583-7780)
 
 ### 荣誉与跨界足迹
 
@@ -41,14 +45,14 @@
   </tr>
 </table>
 
-**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`）· **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**：
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**：
 
 <details>
 <summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
 
-- **智能感知与识别**：[IEEE Biometrics Council](https://ieee-biometrics.org/)（生物识别）· IEEE Sensors Council（传感器）
-- **系统架构与电子设计**：IEEE Systems Council（系统工程）· [IEEE Council on Electronic Design Automation (CEDA)](https://ieee-ceda.org/)（电子设计自动化）
-- **物联网与前沿交叉**：[IEEE Council on RFID](https://ieee-rfid.org/)（射频识别）· IEEE Nanotechnology Council（纳米技术）· IEEE Council on Superconductivity（超导）· [IEEE Transportation Electrification Council](https://tec.ieee.org/)（交通电气化）
+- **智能感知与识别**：[IEEE Biometrics Council](https://ieee-biometrics.org/)（生物识别） · IEEE Sensors Council（传感器）
+- **系统架构与电子设计**：IEEE Systems Council（系统工程） · [IEEE Council on Electronic Design Automation (CEDA)](https://ieee-ceda.org/)（电子设计自动化）
+- **物联网与前沿交叉**：[IEEE Council on RFID](https://ieee-rfid.org/)（射频识别） · IEEE Nanotechnology Council（纳米技术） · IEEE Council on Superconductivity（超导） · [IEEE Transportation Electrification Council](https://tec.ieee.org/)（交通电气化）
 
 </details>
 
@@ -57,22 +61,22 @@
 <table>
   <tr>
     <td align="center" valign="top" width="280">
-      <a href="https://item.jd.com/12730926.html"><img src="./assets/book_arch.jpg" width="135" alt="移动开发架构设计实战" /></a><br />
+      <a href="https://book.douban.com/subject/34872142/"><img src="./assets/book_arch.jpg" width="135" alt="移动开发架构设计实战" /></a><br />
       <b>《移动开发架构设计实战》</b><br />
       <sub>电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目</sub><br />
-      <sub><a href="https://item.jd.com/12730926.html">京东</a> · <a href="https://book.douban.com/subject/34872142/">豆瓣</a> · <a href="https://github.com/leotyndale/AppArchitecture">源码</a> · <a href="https://blog.imuxuan.com/archives/116">勘误</a> · <a href="https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953">培养方案</a> · <a href="https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98">百科</a></sub>
+      <sub><a href="https://book.douban.com/subject/34872142/">豆瓣</a> · <a href="https://item.jd.com/12730926.html">京东</a> · <a href="https://github.com/leotyndale/AppArchitecture">源码</a> · <a href="https://blog.imuxuan.com/archives/116">勘误</a> · <a href="https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953">培养方案</a> · <a href="https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98">百科</a></sub>
     </td>
     <td align="center" valign="top" width="280">
-      <a href="https://imuxuan.com/"><img src="./assets/book_wmk.jpg" width="135" alt="嵬魅枯影" /></a><br />
+      <a href="https://book.douban.com/subject/33396194/"><img src="./assets/book_wmk.jpg" width="135" alt="嵬魅枯影" /></a><br />
       <b>《嵬魅枯影》</b><br />
       <sub>长篇奇幻小说 · 当代文化艺术出版社</sub><br />
-      <sub><a href="https://imuxuan.com/">沐暄公益网</a></sub>
+      <sub><a href="https://book.douban.com/subject/33396194/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
     </td>
     <td align="center" valign="top" width="280">
-      <a href="https://imuxuan.com/"><img src="./assets/book_youth.jpg" width="135" alt="青春进行时" /></a><br />
+      <a href="https://book.douban.com/subject/33409132/"><img src="./assets/book_youth.jpg" width="135" alt="青春进行时" /></a><br />
       <b>《青春进行时》</b><br />
       <sub>校园青春文学 · 时代经典出版社</sub><br />
-      <sub><a href="https://imuxuan.com/">沐暄公益网</a></sub>
+      <sub><a href="https://book.douban.com/subject/33409132/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
     </td>
   </tr>
 </table>
@@ -108,7 +112,7 @@
 | [EnLastLineNoSpaceTextView](https://github.com/leotyndale/EnLastLineNoSpaceTextView) | 消除 TextView `lineSpacingExtra` 末行多余空白 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnLastLineNoSpaceTextView?style=flat-square&color=f59e0b) | [沐暄公益网](https://imuxuan.com/) |
 | [EnViewSelector](https://github.com/leotyndale/EnViewSelector) | 轻量级文字选择与填充控件 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnViewSelector?style=flat-square&color=f59e0b) | [ForDeer 博客](https://blog.imuxuan.com/) |
 
-#### JetBrains 官方市场插件（[开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) · 累计下载 **61,584+**）
+#### JetBrains 官方市场插件（[开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) · 6 款已上架 · 累计下载 **61,800+**）
 
 | 插件 | 下载量 | 核心能力 |
 | --- | --- | --- |
@@ -117,11 +121,11 @@
 | [NR Feature Toggle](https://plugins.jetbrains.com/plugin/11352--nr-feature-toggle) | 7,959+ | 按对象自动生成 Feature Toggle 开关代码 |
 | [Android NR Bundle Builder](https://plugins.jetbrains.com/plugin/10805-android-nr-bundle-builder) | 5,567+ | 以 Builder 模式构造 Bundle，消除方法重载膨胀 |
 | [NR Coding Style](https://plugins.jetbrains.com/plugin/12765-nr-coding-style) | 3,947+ | 基于 P3C、PMD、GitHook 与 PsiApi 落地代码规范 |
-| [Chat Memory (AI History & MCP)](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) | New (审核中) | 在 IntelliJ / Android Studio 内本地全文检索 Cursor / Antigravity / Codex / ChatGPT 对话历史 |
+| [Chat Memory (AI History & MCP)](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) | v0.1.0 (已上架) | 在 IntelliJ / Android Studio 内本地全文检索 Cursor / Antigravity / Codex / ChatGPT 对话历史 |
 
 ### 发明专利与著作权
 
-第一发明人公开专利申请 **21 项（14 项已授权）** · 第一著作权人 **2 项**
+第一发明人公开专利申请 **21 项（16 项已授权）** · 第一著作权人 **2 项**
 
 <details>
 <summary>展开查看完整 21 项公开专利与 2 项著作权清单（附 Google Patents / 版权验证链接）</summary>
@@ -141,10 +145,10 @@
 | 11 | [CN109445966B](https://patents.google.com/patent/CN109445966B/zh) | 事件处理方法、装置、介质和计算设备 | 发明专利 | 已授权（2020-11-10） |
 | 12 | [CN109344277B](https://patents.google.com/patent/CN109344277B/zh) | 图片处理方法、装置、介质和计算设备 | 发明专利 | 已授权（2020-10-20） |
 | 13 | [CN121165989A](https://patents.google.com/patent/CN121165989A/zh) | 移动端手动抠图方法及系统、目标搜索方法及系统 | 发明专利 | 公开（2025-12-19） |
-| 14 | [CN113342347A](https://patents.google.com/patent/CN113342347A/zh) | 信息处理方法、装置、计算设备以及介质 | 发明专利 | 实质审查中 |
+| 14 | [CN113342347B](https://patents.google.com/patent/CN113342347B/zh) | 信息处理方法、装置、计算设备以及介质 | 发明专利 | 已授权（2025-07-11） |
 | 15 | [CN113221052A](https://patents.google.com/patent/CN113221052A/zh) | 一种数据预取方法、装置、电子设备及存储介质 | 发明专利 | 实质审查中 |
 | 16 | [CN113343649A](https://patents.google.com/patent/CN113343649A/zh) | 文件注释方法、装置、存储介质和计算设备 | 发明专利 | 实质审查中 |
-| 17 | [CN113094051A](https://patents.google.com/patent/CN113094051A/zh) | 应用程序的构建方法、装置、设备和介质 | 发明专利 | 实质审查中 |
+| 17 | [CN113094051B](https://patents.google.com/patent/CN113094051B/zh) | 应用程序的构建方法、装置、设备和介质 | 发明专利 | 已授权（2025-10-31） |
 | 18 | [CN111338939A](https://patents.google.com/patent/CN111338939A/zh) | 应用程序调试方法、介质、装置和计算设备 | 发明专利 | 实质审查中 |
 | 19 | [CN109086117A](https://patents.google.com/patent/CN109086117A/zh) | 消息显示方法和装置 | 发明专利 | 实质审查中 |
 | 20 | [CN204265756U](https://patents.google.com/patent/CN204265756U/zh) | 一种乙醇能源草燃烧和再循环的沼气池 | 实用新型 | 已授权（2015-04-15） |
@@ -165,10 +169,28 @@
 | `2020.10` QCon 全球软件开发者大会 | [在领域驱动设计（DDD）下重构 APP 架构](https://qcon.infoq.cn/2020/beijing/presentation/2452) | 北京站特邀讲师 |
 | `InfoQ` 首发技术实践 | [网易新闻 QUIC 敏捷实践](https://www.infoq.cn/article/FyHfrAfWtwgPW4q1oRF1) | QUIC 占比 75%+ · RT -45% · 错误率 -50%+ |
 
+### 自有站点与沐暄生态（imuxuan.com）
+
+| 站点 | 定位与核心内容 | 入口 |
+| --- | --- | --- |
+| **沐暄公益网（imuxuan.com）** | 创立于 2009 年的原创文学与公益文学社区，持续承载诗歌、散文、小说、意识流与环球游记创作交流。 | [imuxuan.com](https://imuxuan.com/) |
+| **ForDeer 技术博客（blog.imuxuan.com）** | 个人技术与文学博客“林鹿，沧海寻珠”，分享 Android / 跨端架构设计、Java/Kotlin 实战与《移动开发架构设计实战》勘误。 | [blog.imuxuan.com](https://blog.imuxuan.com/) |
+| **Imuxuan DevTools（tools.imuxuan.com）** | 35 款零上传、纯浏览器端运行的开发者与 AI 效率工具（LLM VRAM 显存测算、JSON 转 Kotlin/TS、WebP 转换、CIDR 与 SaaS 测算等）。 | [tools.imuxuan.com](https://tools.imuxuan.com/) |
+
 ### 美食影响力与生活方式作品
 
 | 平台 / 作品 | 核心数据与认证 | 入口 |
 | --- | --- | --- |
 | **大众点评“李良逸”** | Lv8 · 黑钻会员 · 官方红V“优质内容创作者”（注册 12 年 · 93 枚勋章）· **3,184.9 万+ 公开浏览**（笔记 2,281.2 万 + 评价 903.7 万）· **引导 17.5 万+ 人选店** · 1.8 万+ 粉丝 · 67.0 万+ 获赞 · 127 国 / 326 城 · 13,718 次打卡（12,663 个独立地点 · 北京覆盖率 52.6%）· 7,079 篇公开评价（>10 万字） | 站内搜索“李良逸” |
-| **ÉTOILE 摘星志** | 覆盖 47 城 · **492 家指南名店**（384 家米其林星级食府 / 579 颗米其林星冕：57 三星 / 81 二星 / 246 一星 / 17 绿星、61 家 World's / Asia's 50 Best、13 家 21 帽厨师帽食府）个人美食年鉴 | [在线访问](https://leotyndale.github.io/etoile-almanach/) · [源码](https://github.com/leotyndale/etoile-almanach) |
+| **ÉTOILE 摘星志** | 覆盖 47 城 · **492 家指南名店**（384 家米其林星级食府 / 579 颗米其林星冕：57 三星 / 81 二星 / 246 一星 / 17 绿星、61 家 World's / Asia's 50 Best、13 家 21 帽厨师帽食府）个人美食年鉴；已提交第 33 届 Gourmand 世界美食图书奖（数字版）并获创始人 Edouard Cointreau 确认收悉 | [在线访问](https://leotyndale.github.io/etoile-almanach/) · [源码](https://github.com/leotyndale/etoile-almanach) |
 | **清华食堂指南** | 校园食堂距离排序、实时营业状态与日常美食打卡 Web 应用 | [在线访问](https://leotyndale.github.io/tsinghua-food/) |
+
+### 独立音乐与数字厂牌（MUXUAN RECORDS · 沐暄唱片）
+
+以 **Yunpeng Li · 李良逸** 与独立厂牌 **[MUXUAN RECORDS（沐暄唱片）](https://musicbrainz.org/label/60446332-d379-4987-bd04-c80c9f71420c)** 发行电子与跨界氛围音乐作品：
+
+| 编号 / 作品 | 规格与发行状态 | 收听与档案入口 |
+| --- | --- | --- |
+| **MXR-001** · 《MERIDIAN 130（子午线 130）》 | 6 首录音室专辑 · Melodic Techno / Deep House / Ambient Electronica（已上线） | [网易云音乐](https://music.163.com/#/album?id=412671742) · [Audiomack](https://audiomack.com/leotyndale/album/meridian-130) · [MusicBrainz](https://musicbrainz.org/release/0501662d-d2fb-4f39-8350-2faa86cbe00e) |
+| **MXR-002** · 《TRANSIT & RESPITE（过境与喘息）》 | 6 首录音室专辑 · SQ 无损发行（已上线） | [网易云音乐](https://music.163.com/#/album?id=412836812) |
+| **音乐人官方主页** | Yunpeng Li · 李良逸（多平台同步档案） | [网易云音乐](https://music.163.com/#/artist?id=131451235) · [MusicBrainz](https://musicbrainz.org/artist/ea53f350-2079-4ec6-8409-24fa50382598) · [YouTube](https://www.youtube.com/@LeoTyndale) · [Audiomack](https://audiomack.com/leotyndale) · [BandLab](https://www.bandlab.com/leotyndale) |
