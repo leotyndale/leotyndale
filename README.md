@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**：
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366**
 
 <details>
 <summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
