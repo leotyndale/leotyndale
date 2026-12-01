@@ -5,7 +5,7 @@
 [![PKU SSM](https://img.shields.io/badge/PKU-Software_%26_Microelectronics-8C0000?style=flat-square)](https://ss.pku.edu.cn/)
 [![Android GDE](https://img.shields.io/badge/Google-Android_GDE-1f2937?style=flat-square&logo=google&logoColor=white)](https://developers.google.com/profile/u/fly)
 [![Sigma Xi](https://img.shields.io/badge/Sigma_Xi-Full_Member-1E3A8A?style=flat-square)](https://www.sigmaxi.org/)
-[![IEEE Member](https://img.shields.io/badge/IEEE-Member_(Beijing_Section)-00629B?style=flat-square&logo=ieee&logoColor=white)](https://www.ieee.org/)
+[![IEEE Member](https://img.shields.io/badge/IEEE-Member_(Beijing_Section)-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)
 [![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories)
 [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/)
 [![Homepage](https://img.shields.io/badge/Profile-me.imuxuan.com-1E3A8A?style=flat-square)](https://me.imuxuan.com/)
