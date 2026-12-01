@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **[IEEE Member](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF（中国计算机学会）](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M**
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **[IEEE Member](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF（中国计算机学会）](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M** · **[Coalition for Secure AI（CoSAI · OASIS）](https://www.coalitionforsecureai.org/) OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）** · **[W3C WebML 社区组 & IETF QUIC](https://www.w3.org/community/webmachinelearning/) W3C Web Machine Learning Community Group（#181536）& IETF quic@ietf.org**
 
 <details>
 <summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
@@ -82,6 +82,11 @@
 </table>
 
 **特邀系列课程**：[《程序员的向上管理法》](https://coding.imooc.com/class/580.html)（慕课网官方特邀录制 · 工程师职业成长、研发效能对齐与职场沟通方法论）
+
+#### 学术预印本（Zenodo 永久 DOI）
+
+- [Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture](https://doi.org/10.5281/zenodo.24734909) — `10.5281/zenodo.24734909`（Zenodo 预印本（AI 安全与零落盘隐私架构））
+- [Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling](https://doi.org/10.5281/zenodo.24734929) — `10.5281/zenodo.24734929`（Zenodo 预印本（心理测量与大模型对齐））
 
 #### 高校馆藏与培养方案收录（《移动开发架构设计实战》，ISBN `9787121375071`）
 
