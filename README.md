@@ -12,7 +12,7 @@
 [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/)
 [![DevTools](https://img.shields.io/badge/Tools-Imuxuan_DevTools-059669?style=flat-square)](https://tools.imuxuan.com/)
 [![MUXUAN RECORDS](https://img.shields.io/badge/Music-MUXUAN_RECORDS-0F766E?style=flat-square)](https://music.163.com/#/artist?id=131451235)
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0009-4583-7780-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4583-7780)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4583--7780-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4583-7780)
 
 ### 荣誉与跨界足迹
 
@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **IEEE Member**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF 专业会员](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M**
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **[IEEE Member](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF（中国计算机学会）](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M**
 
 <details>
 <summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
