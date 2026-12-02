@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`） · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **[IEEE Member](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF（中国计算机学会）](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M** · **[Coalition for Secure AI（CoSAI · OASIS）](https://www.coalitionforsecureai.org/) OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）** · **[W3C WebML 社区组 & IETF QUIC](https://www.w3.org/community/webmachinelearning/) W3C Web Machine Learning Community Group（#181536）& IETF quic@ietf.org**
+**学术背景与专业学会**：[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)（工程管理硕士（人工智能方向）在读 · 2026 - Present）：著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100` · **[ORCID](https://orcid.org/0009-0009-4583-7780)**（`0009-0009-4583-7780`） · [内蒙古工业大学](https://www.imut.edu.cn/)（软件工程 · 工学学士 · 2012 - 2016）：在校获 63 项奖项（国际 7 / 国赛 19 / 省校 37）：2015 ASC15 世界大学生超算竞赛荣耀奖（队长）、蓝桥杯国赛二等奖、全国 TRIZ 杯二等奖、全国大学生科普创作大赛第 9 名、安博杯编程五连冠；获 Oracle OCPJ、IBM 高级软件工程师与 Adobe 专家认证 · **[Sigma Xi（科学研究荣誉学会）](https://www.sigmaxi.org/) Full Member（正式会员）** · **[IEEE Member](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)**（`R10 · Beijing Section`），活跃于 **IEEE Young Professionals (YP)** 与 **IEEE SIGHT**，并加入 **8 个 IEEE 技术委员会（Technical Councils）**： · **[ACM 专业会员](https://www.acm.org/) Professional Member · 会员号 #7973366** · **[CCF（中国计算机学会）](https://www.ccf.org.cn/) 专业会员 · 会员号 #A77441M** · **[Coalition for Secure AI（CoSAI · OASIS）](https://www.coalitionforsecureai.org/) OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）** · **[W3C WebML 社区组 & IETF QUIC](https://www.w3.org/community/webmachinelearning/) W3C Web Machine Learning Community Group（#181536）& IETF quic@ietf.org**
 
 <details>
 <summary>展开查看所属 IEEE 技术委员会（8 个 Technical Councils）</summary>
@@ -55,6 +55,22 @@
 - **物联网与前沿交叉**：[IEEE Council on RFID](https://ieee-rfid.org/)（射频识别） · IEEE Nanotechnology Council（纳米技术） · IEEE Council on Superconductivity（超导） · [IEEE Transportation Electrification Council](https://tec.ieee.org/)（交通电气化）
 
 </details>
+
+### 职业履历与架构经历
+
+| 周期 | 机构 | 角色 | 核心工作 |
+| --- | --- | --- | --- |
+| `2026.10 - Present` | **滴滴出行（DiDi Global）** | 资深架构师 | 主导移动客户端系统架构演进、跨端工程体系建设与端侧 AI 能力在出行与金融业务中的落地。 |
+| `2025.07 - 2026.09` | **京东零售（JD.com）** | 资深架构师 | 主导门店地图面向 Android、iOS 与 HarmonyOS 的 Taro 三端跨端迁移，通过协议与负载优化改善首屏与搜索体验，并构建 AI 辅助 Native 转 Taro 及三端视觉一致性巡检工具。 |
+| `2021.03 - 2025.07` | **阿里巴巴集团（Alibaba.com）** | 高级无线架构师（Android） | 主导全球图搜客户端架构演进，集成 TensorFlow Lite 实现端侧目标识别与毫秒级预选区加速，并推动主搜业务面向 Android 与 iOS 的 Flutter 跨端迁移。 |
+| `2016.03 - 2021.03` | **网易（架构组）** | 资深 Android 工程师 | 主导网易新闻生产环境 QUIC 协议实践（InfoQ 公开报道）、NRTripod 四层客户端风控体系、40+ 页组件化改造蓝图及 NResopt Gradle 资源优化插件。 |
+
+### 人才认定、早期荣誉与跨界里程碑
+
+- **杭州市高层次人才（E 类）**：证书号 `E00108326`（2023 年 5 月认定）
+- **2014《科学中国人》一作论文 & V-Human 数字人**：发表 CPTI（9 种中医体质 × 16 型 MBTI）跨学科论文（CN11-3292/G3 第 10 期），并构建 V-Human 三维数字人模型获全国移动互联网创新百强
+- **吉林省作家协会 / 青年文学与科普荣誉**：吉林省青少年作家协会会员（2009）、2010 全球最具影响力中文文学小说论坛 100 强第 4 名、2013 全国大学生科普创作大赛第 9 名（前 0.83%）
+- **国际马拉松完赛**：2015 深圳国际马拉松半程（21.0975 km）& 2016 北京国际马拉松完赛
 
 ### 著作、馆藏与课程
 
@@ -169,10 +185,19 @@
 | --- | --- | --- |
 | `2023.12` Google DevFest Bishkek | [AI Image search: CameraX with machine learning on Alibaba.com](https://www.youtube.com/watch?v=QkHs8hHiXww) | 吉尔吉斯斯坦国际分享 |
 | `2023.09` APEC App Challenge | [ExpertPro（亚军作品官方视频）](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) | 美国西雅图官方决赛 |
+| `2023.07` Google Compose Shanghai | Custom Drawing with Android Compose | 上海现场分享 |
+| `2022.06` Google I/O Extended Hangzhou | The New CameraX and Machine Learning | 杭州技术分享 |
+| `2022.04` Google Community Talks | My Most Frequently Used Android Development Techniques | GDG 社区技术分享 |
+| `2021.12` Google Developer Summit Xi'an | How to Write Code Your Colleagues Cannot Maintain | 线上 50,000+ 观众 |
+| `2021.12` Google DevFest Hangzhou | If You Were an Android Architect | 杭州 DevFest 专题分享 |
 | `2021.11` Google DevFest Shanghai | [从宇宙大爆炸到 Android](https://www.bilibili.com/video/BV1Ur4y1H77h/) | 线下 1,400 / 线上 30 万 |
+| `2021.08` Google I/O Extended Recap | Android 12: Closing Pandora's Box | Google I/O 专题复盘 |
+| `2021.07` MobTech CoderPark | Powering 3 Billion Devices: Five Things to Know About Android 12 | 线上 10,000+ 观众 |
 | `2021.06` Google Community Talks | [4 大变革：Android 虚拟机的前世今生](https://gdg.community.dev/events/details/google-gdg-beijing-presents-she-qu-shuo-ben-zhou-si-wan-4da-bian-ge-androidxu-ni-ji-de-qian-shi-jin-sheng/) | GDG 社区技术分享 |
+| `2021.02` QCon 案例研习社 | Applying VIPER Architecture to Mobile Apps | 线上 3,000+ 观众 |
+| `2020.11` Google DevFest Shijiazhuang | 0.01% Crash Rate: Building an App Risk-Control Toolkit with Firebase | 石家庄现场分享 |
 | `2020.10` QCon 全球软件开发者大会 | [在领域驱动设计（DDD）下重构 APP 架构](https://qcon.infoq.cn/2020/beijing/presentation/2452) | 北京站特邀讲师 |
-| `InfoQ` 首发技术实践 | [网易新闻 QUIC 敏捷实践](https://www.infoq.cn/article/FyHfrAfWtwgPW4q1oRF1) | QUIC 占比 75%+ · RT -45% · 错误率 -50%+ |
+| `InfoQ` 首发技术实践 | [网易新闻 QUIC 敏捷实践](https://www.infoq.cn/article/FyHfrAfWtwgPW4q1oRF1) | QUIC 公开技术实践文章 |
 
 ### 自有站点与沐暄生态（imuxuan.com）
 
