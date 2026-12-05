@@ -154,7 +154,7 @@
 <a id="02-academia"></a>
 ### 02 · 教育背景、技术专著与科学学会 | Education, Monograph, Societies & Early Honors
 
-- **[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)** · 工程管理硕士（人工智能方向）在读（`2026 - Present`） — 著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`
+- **[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)** · 人工智能方向硕士在读（`2026 - Present`） — 著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`
 - **软件工程 · 工学学士**（B.Eng. in Software Engineering · `2012 - 2016`）
 
 **全球学术身份与知识图谱**：[ORCID `0009-0009-4583-7780`](https://orcid.org/0009-0009-4583-7780)（4 条权威外链同步） · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex `A5165860519`](https://openalex.org/authors/A5165860519)（已认领） · [Wikidata Person `Q142387674`](https://www.wikidata.org/wiki/Q142387674) · [Wikidata Book `Q142387640`](https://www.wikidata.org/wiki/Q142387640)
@@ -369,7 +369,7 @@
 
 - **[沐暄公益网（imuxuan.com）](https://imuxuan.com/)** — 创立于 2009 年的原创文学与公益文学社区，持续承载诗歌、散文、小说、意识流与环球游记创作交流。
 - **[ForDeer 技术博客（blog.imuxuan.com）](https://blog.imuxuan.com/)** — 个人技术与文学博客“林鹿，沧海寻珠”，分享 Android / 跨端架构设计、Java/Kotlin 实战与《移动开发架构设计实战》勘误。
-- **[Imuxuan DevTools（tools.imuxuan.com）](https://tools.imuxuan.com/)** — 35 款零上传、纯浏览器端运行的开发者与 AI 效率工具（LLM VRAM 显存测算、JSON 转 Kotlin/TS、WebP 转换、CIDR 与 SaaS 测算等）。
+- **[Imuxuan DevTools（tools.imuxuan.com）](https://tools.imuxuan.com/)** — 134 个零上传、纯浏览器端运行的开发者与 AI 工具专题页（含 42 个大模型显存测算专页、JSON 转 Kotlin/TS、WebP、CIDR 与 SaaS 测算等）。
 
 </details>
 
