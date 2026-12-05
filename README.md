@@ -19,7 +19,7 @@
     <td align="center" valign="top" width="25%">
       <a href="https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners"><img src="./assets/card_apec_v3.jpg" width="185" alt="2023 APEC App Challenge Runner-Up Seattle" /></a><br />
       <b>APEC 挑战赛亚军</b><br />
-      <sub>2023 西雅图 · ExpertPro</sub><br />
+      <sub>2023 西雅图 · ExportPro</sub><br />
       <sub><a href="https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners">官方新闻稿</a> · <a href="https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge">官方视频</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
@@ -78,7 +78,7 @@
 | 时间 / 平台 | 主题与链接 | 亮点说明 |
 | --- | --- | --- |
 | `2023.12` Google DevFest Bishkek | [AI Image search: CameraX with machine learning on Alibaba.com](https://www.youtube.com/watch?v=QkHs8hHiXww) | 吉尔吉斯斯坦国际分享 |
-| `2023.09` APEC App Challenge | [ExpertPro（亚军作品官方视频）](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) | 美国西雅图官方决赛 |
+| `2023.09` APEC App Challenge | [ExportPro（亚军作品官方视频）](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) | 美国西雅图官方决赛 |
 | `2021.11` Google DevFest Shanghai | [从宇宙大爆炸到 Android](https://www.bilibili.com/video/BV1Ur4y1H77h/) | 线下 1,400 / 线上 30 万 |
 | `2020.10` QCon 全球软件开发者大会 | [在领域驱动设计（DDD）下重构 APP 架构](https://qcon.infoq.cn/2020/beijing/presentation/2452) | 北京站特邀讲师 |
 | `InfoQ` 首发技术实践 | [网易新闻 QUIC 敏捷实践](https://www.infoq.cn/article/FyHfrAfWtwgPW4q1oRF1) | QUIC 公开技术实践文章 |
@@ -122,7 +122,7 @@
 | 时间 / 平台 | 演讲 / 技术文章主题 | 亮点说明 |
 | --- | --- | --- |
 | `2023.12` Google DevFest Bishkek | [AI Image search: CameraX with machine learning on Alibaba.com](https://www.youtube.com/watch?v=QkHs8hHiXww) | 吉尔吉斯斯坦国际分享 |
-| `2023.09` APEC App Challenge | [ExpertPro（亚军作品官方视频）](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) | 美国西雅图官方决赛 |
+| `2023.09` APEC App Challenge | [ExportPro（亚军作品官方视频）](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) | 美国西雅图官方决赛 |
 | `2023.07` Google Compose Shanghai | Custom Drawing with Android Compose | 上海现场分享 |
 | `2022.06` Google I/O Extended Hangzhou | The New CameraX and Machine Learning | 杭州技术分享 |
 | `2022.04` Google Community Talks | My Most Frequently Used Android Development Techniques | GDG 社区技术分享 |
