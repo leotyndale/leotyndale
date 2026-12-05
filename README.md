@@ -165,7 +165,6 @@
 ### 02 · 教育背景、技术专著与科学学会 | Education, Monograph, Societies & Early Honors
 
 - **[北京大学 · 软件与微电子学院（PKU SSM）](https://ss.pku.edu.cn/)** · 人工智能方向硕士在读（`2026 - Present`） — 著作《移动开发架构设计实战》获[北京大学图书馆中心馆藏收录](https://pku.summon.serialssolutions.com/#!/search?ho=t&include.ft.matches=f&l=zh-CN&q=9787121375071)，`TP316/1100`
-- **软件工程 · 工学学士**（B.Eng. in Software Engineering · `2012 - 2016`）
 
 **全球学术身份与知识图谱**：[ORCID `0009-0009-4583-7780`](https://orcid.org/0009-0009-4583-7780)（4 条权威外链同步） · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex `A5165860519`](https://openalex.org/authors/A5165860519)（已认领） · [Wikidata Person `Q142387674`](https://www.wikidata.org/wiki/Q142387674) · [Wikidata Book `Q142387640`](https://www.wikidata.org/wiki/Q142387640)
 
