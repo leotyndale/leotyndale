@@ -296,12 +296,13 @@
 | **[OpenSSF（Linux 基金会开源安全基金会）](https://openssf.org/groups/ai-ml-security/)**（OpenSSF (Linux Foundation)） | `Working Group Contributor` | Working Group Contributor（AI/ML Security WG & SAFE-MCP SIG） |
 | **[W3C WebML 社区组 & IETF QUIC](https://www.w3.org/community/webmachinelearning/)**（W3C WebML CG & IETF QUIC） | `Participant` | W3C Web Machine Learning Community Group（#181536）& IETF quic@ietf.org / masque / cfrg / tls / httpbis |
 | **[WHO-ITU-WIPO 全球健康人工智能倡议（GI-AI4H）](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)**（WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H)） | `Participant` | fgai4h, fgeai, fgai4htgpsy (Psychiatry), fgai4htgtm (Traditional Medicine) 均已获批 |
+| **[国际电信联盟焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)**（ITU-T Focus Group (FG-TIDA)） | `Participant` | fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批（Reg. 75191445-10-TEBD） |
 | **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)**（GA4GH (Global Alliance for Genomics and Health)） | `Individual Contributor & Work Stream Participant` | Individual Contributor & Work Stream Participant（AI Work Stream） |
 | **[JMIR 期刊同行评审专家](https://www.jmir.org/)**（JMIR Publications Peer Reviewer） | `Peer Reviewer` | ORCID 认证审稿人（首篇审稿 ms#115313 已提交） |
 | **[JOSS（开源软件期刊）](https://joss.theoj.org/)**（JOSS (Journal of Open Source Software)） | `Volunteer Software Reviewer` | Volunteer Software Reviewer（JOSS Reviewer Pool · GitHub & ORCID 认证） |
 
 <details>
-<summary>展开核验：全部 11 项国际标准治理、互联网治理学会与开放同行评审全量档案</summary>
+<summary>展开核验：全部 14 项国际标准治理、互联网治理学会与开放同行评审全量档案</summary>
 
 | 组织 / 平台 | 英文名称 | 精确头衔（Exact Title） | 详细核验说明 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -310,6 +311,9 @@
 | **[OpenSSF（Linux 基金会开源安全基金会）](https://openssf.org/groups/ai-ml-security/)** | OpenSSF (Linux Foundation) | `Working Group Contributor` | Working Group Contributor（AI/ML Security WG & SAFE-MCP SIG） | `live` |
 | **[W3C WebML 社区组 & IETF QUIC](https://www.w3.org/community/webmachinelearning/)** | W3C WebML CG & IETF QUIC | `Participant` | W3C Web Machine Learning Community Group（#181536）& IETF quic@ietf.org / masque / cfrg / tls / httpbis | `active` |
 | **[WHO-ITU-WIPO 全球健康人工智能倡议（GI-AI4H）](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)** | WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H) | `Participant` | fgai4h, fgeai, fgai4htgpsy (Psychiatry), fgai4htgtm (Traditional Medicine) 均已获批 | `live` |
+| **[国际电信联盟焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)** | ITU-T Focus Group (FG-TIDA) | `Participant` | fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批（Reg. 75191445-10-TEBD） | `live` |
+| **[亚太互联网络信息中心政策特别兴趣小组（APNIC Policy SIG）](https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)** | APNIC Policy SIG | `Community Participant` | 亚太区互联网地址资源政策工作组活跃订阅成员（sig-policy@lists.apnic.net） | `live` |
+| **[亚洲开发银行个人独立顾问库（ADB CMS）](https://cms.adb.org/)** | Asian Development Bank (ADB) CMS | `Registered Individual Consultant` | 在册个人独立顾问（CMS #294819，信息技术方向） | `live` |
 | **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)** | GA4GH (Global Alliance for Genomics and Health) | `Individual Contributor & Work Stream Participant` | Individual Contributor & Work Stream Participant（AI Work Stream） | `live` |
 | **[国际互联网协会（ISOC）](https://www.internetsociety.org/)** | Internet Society (ISOC) | `Global Individual Member` | Global Individual Member（Cybersecurity SIG） | `active` |
 | **[国际研究数据联盟（RDA）& 国际政府科学咨询网络（INGSA）](https://www.rd-alliance.org/)** | Research Data Alliance (RDA) & INGSA | `Member` | RDA 个人会员（加入 AI in Research 等 3 个工作组）& INGSA 会员 | `live` |
