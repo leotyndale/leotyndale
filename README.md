@@ -54,20 +54,28 @@
 
 </details>
 
-#### 核心开源代表项目（AI Agent · 跨端架构 · 大模型安全 · 语料工具）
+#### 高星开源代表项目（社区星标验证 · 1.3k+ Stars）
 
 | 项目 | 核心定位 | Stars | 入口 |
 | --- | --- | --- | --- |
-| [mobile-agent-skills](https://github.com/leotyndale/mobile-agent-skills) | Claude Code / Cursor / Codex 移动端 AI 技能库 | ![Stars](https://img.shields.io/github/stars/leotyndale/mobile-agent-skills?style=flat-square&color=f59e0b) | [10 项技能](https://github.com/leotyndale/mobile-agent-skills#the-10-production-skills) |
-| [model-brace](https://github.com/leotyndale/model-brace) | AI 模型与推理强度选型护具 · 零 Token 缓存教练 | ![Stars](https://img.shields.io/github/stars/leotyndale/model-brace?style=flat-square&color=f59e0b) | [中文文档](https://github.com/leotyndale/model-brace/blob/main/README.zh-CN.md) |
-| [parity-patrol](https://github.com/leotyndale/parity-patrol) | AI 驱动 H5 ↔ Native 跨端视觉一致性巡检引擎 | ![Stars](https://img.shields.io/github/stars/leotyndale/parity-patrol?style=flat-square&color=f59e0b) | [中文文档](https://github.com/leotyndale/parity-patrol/blob/main/README_CN.md) |
-| [chat-memory-mcp](https://github.com/leotyndale/chat-memory-mcp) | 多 IDE 对话历史本地 Rust SQLite FTS5 记忆层 | ![Stars](https://img.shields.io/github/stars/leotyndale/chat-memory-mcp?style=flat-square&color=f59e0b) | [文档](https://github.com/leotyndale/chat-memory-mcp/blob/main/README_CN.md) · [VS Code](https://github.com/leotyndale/chat-memory-vscode) · [JB](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) |
-| [mental-health-over-refusal-bench](https://github.com/leotyndale/mental-health-over-refusal-bench) | 大模型心理健康过度拒答与反谄媚评测基准 v0.3 | ![Stars](https://img.shields.io/github/stars/leotyndale/mental-health-over-refusal-bench?style=flat-square&color=f59e0b) | [Zenodo DOI](https://doi.org/10.5281/zenodo.24734909) |
-| [dianping-review-exporter](https://github.com/leotyndale/dianping-review-exporter) | Chrome CDP 大众点评评价零依赖导出（108.6万字） | ![Stars](https://img.shields.io/github/stars/leotyndale/dianping-review-exporter?style=flat-square&color=f59e0b) | [English](https://github.com/leotyndale/dianping-review-exporter/blob/main/README_EN.md) |
-| [pptx-morph](https://github.com/leotyndale/pptx-morph) | python-pptx 与 AI Agent 原生 Morph 动效引擎 | ![Stars](https://img.shields.io/github/stars/leotyndale/pptx-morph?style=flat-square&color=f59e0b) | [Skill](https://github.com/leotyndale/pptx-morph/blob/main/skills/pptx-morph/SKILL.md) |
 | [EnFloatingView](https://github.com/leotyndale/EnFloatingView) | 免权限全 ROM 兼容应用内悬浮窗（1.2k+ Stars） | ![Stars](https://img.shields.io/github/stars/leotyndale/EnFloatingView?style=flat-square&color=f59e0b) | [原理](https://blog.imuxuan.com/archives/92) |
 | [AppArchitecture](https://github.com/leotyndale/AppArchitecture) | 2026 移动架构指南与《移动开发架构设计实战》源码 | ![Stars](https://img.shields.io/github/stars/leotyndale/AppArchitecture?style=flat-square&color=f59e0b) | [指南](https://github.com/leotyndale/AppArchitecture/tree/master/playbook) · [勘误](https://blog.imuxuan.com/archives/116) |
-| [etoile-almanach](https://github.com/leotyndale/etoile-almanach) | 个人米其林与 50 Best 环球美食地图开源模板 | ![Stars](https://img.shields.io/github/stars/leotyndale/etoile-almanach?style=flat-square&color=f59e0b) | [年鉴](https://leotyndale.github.io/etoile-almanach/) · [指南](https://me.imuxuan.com/etoile-almanach/guides/) |
+| [EnCrashWhiteList](https://github.com/leotyndale/EnCrashWhiteList) | Android ROM 崩溃白名单与主线程异常治理组件 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnCrashWhiteList?style=flat-square&color=f59e0b) | [博客](https://blog.imuxuan.com/) |
+| [EnDebugBubble](https://github.com/leotyndale/EnDebugBubble) | 免权限应用内悬浮调试气泡与实时内存监控 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnDebugBubble?style=flat-square&color=f59e0b) | [博客](https://blog.imuxuan.com/) |
+| [EnLastLineNoSpaceTextView](https://github.com/leotyndale/EnLastLineNoSpaceTextView) | 消除 Android TextView 末行多余行距空白 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnLastLineNoSpaceTextView?style=flat-square&color=f59e0b) | [主页](https://imuxuan.com/) |
+
+#### 2026 近期开源工具与研究底座（AI Agent · 安全评测 · 数据工程）
+
+| 项目 | 核心定位 | 形态与入口 |
+| --- | --- | --- |
+| [chat-memory-mcp](https://github.com/leotyndale/chat-memory-mcp) | 多 IDE 对话历史本地 Rust SQLite FTS5 记忆层 | `Rust · MCP` · [文档](https://github.com/leotyndale/chat-memory-mcp/blob/main/README_CN.md) · [VS Code](https://github.com/leotyndale/chat-memory-vscode) · [JB](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) |
+| [mental-health-over-refusal-bench](https://github.com/leotyndale/mental-health-over-refusal-bench) | 大模型心理健康过度拒答与反谄媚评测基准 v0.3 | `Python · Benchmark` · [Zenodo DOI](https://doi.org/10.5281/zenodo.24734909) |
+| [mobile-agent-skills](https://github.com/leotyndale/mobile-agent-skills) | Claude Code / Cursor / Codex 移动端 AI 技能库 | `Agent Skills` · [10 项技能](https://github.com/leotyndale/mobile-agent-skills#the-10-production-skills) |
+| [parity-patrol](https://github.com/leotyndale/parity-patrol) | AI 驱动 H5 ↔ Native 跨端视觉一致性巡检引擎 | `Python · VLM` · [中文文档](https://github.com/leotyndale/parity-patrol/blob/main/README_CN.md) |
+| [model-brace](https://github.com/leotyndale/model-brace) | AI 模型与推理强度选型护具 · 零 Token 缓存教练 | `CLI · Agent` · [中文文档](https://github.com/leotyndale/model-brace/blob/main/README.zh-CN.md) |
+| [pptx-morph](https://github.com/leotyndale/pptx-morph) | python-pptx 与 AI Agent 原生 Morph 动效引擎 | `Python · Morph` · [Skill](https://github.com/leotyndale/pptx-morph/blob/main/skills/pptx-morph/SKILL.md) |
+| [dianping-review-exporter](https://github.com/leotyndale/dianping-review-exporter) | Chrome CDP 大众点评评价零依赖导出（108.6万字） | `Python · CDP` · [English](https://github.com/leotyndale/dianping-review-exporter/blob/main/README_EN.md) |
+| [etoile-almanach](https://github.com/leotyndale/etoile-almanach) | 个人米其林与 50 Best 环球美食地图开源模板 | `Live Site` · [年鉴](https://leotyndale.github.io/etoile-almanach/) · [指南](https://me.imuxuan.com/etoile-almanach/guides/) |
 
 #### JetBrains 官方市场插件（[开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) · 6 款已上架 · 累计下载 **61,800+**）
 
@@ -124,7 +132,7 @@
 </details>
 
 <details>
-<summary>展开核验：全部 15 场技术大会演讲与 7 项参赛源码 / 早期 Android 组件（含 APEC 亚军 ExportPro）</summary>
+<summary>展开核验：全部 15 场技术大会演讲与 4 项参赛源码 / 早期 Android 组件（含 APEC 亚军 ExportPro）</summary>
 
 | 时间 / 平台 | 演讲 / 技术文章主题 | 亮点 |
 | --- | --- | --- |
@@ -144,15 +152,12 @@
 | `2020.10` QCon 全球软件开发者大会 | [在领域驱动设计（DDD）下重构 APP 架构](https://qcon.infoq.cn/2020/beijing/presentation/2452) | 北京站特邀讲师 |
 | `InfoQ` 首发技术实践 | [网易新闻 QUIC 敏捷实践](https://www.infoq.cn/article/FyHfrAfWtwgPW4q1oRF1) | QUIC 公开技术实践文章 |
 
-| 参赛源码 / 经典组件 | 核心定位 | Stars | 入口 |
-| --- | --- | --- | --- |
-| [ExportPro](https://github.com/leotyndale/ExportPro) | 2023 APEC 西雅图全球亚军参赛 Android 源码 | ![Stars](https://img.shields.io/github/stars/leotyndale/ExportPro?style=flat-square&color=64748b) | [新闻稿](https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners) · [视频](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) |
-| [EnCrashWhiteList](https://github.com/leotyndale/EnCrashWhiteList) | Android ROM 崩溃白名单与主线程异常治理组件 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnCrashWhiteList?style=flat-square&color=64748b) | [博客](https://blog.imuxuan.com/) |
-| [EnDebugBubble](https://github.com/leotyndale/EnDebugBubble) | 免权限应用内悬浮调试气泡与实时内存监控 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnDebugBubble?style=flat-square&color=64748b) | [博客](https://blog.imuxuan.com/) |
-| [EnLastLineNoSpaceTextView](https://github.com/leotyndale/EnLastLineNoSpaceTextView) | 消除 Android TextView 末行多余行距空白 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnLastLineNoSpaceTextView?style=flat-square&color=64748b) | [主页](https://imuxuan.com/) |
-| [EnViewSelector](https://github.com/leotyndale/EnViewSelector) | 轻量级 Android 文字选择与填充控件 | ![Stars](https://img.shields.io/github/stars/leotyndale/EnViewSelector?style=flat-square&color=64748b) | [博客](https://blog.imuxuan.com/) |
-| [EnVisibility](https://github.com/leotyndale/EnVisibility) | 轻量级 Android View 可见性监听组件（已归档） | ![Stars](https://img.shields.io/github/stars/leotyndale/EnVisibility?style=flat-square&color=64748b) | [博客](https://blog.imuxuan.com/) |
-| [enwolf](https://github.com/leotyndale/enwolf) | 早期安卓安全扫描客户端 · 软著 2014SR195945 | ![Stars](https://img.shields.io/github/stars/leotyndale/enwolf?style=flat-square&color=64748b) | [软著](https://banquan.tianyancha.com/rj/17cv4o5eec411564dbe50313fl1cv9c6) |
+| 参赛源码 / 早期组件 | 核心定位 | 入口 |
+| --- | --- | --- |
+| [ExportPro](https://github.com/leotyndale/ExportPro) | 2023 APEC 西雅图全球亚军参赛 Android 源码 | [新闻稿](https://www.apec.org/press/news-releases/2023/apec-app-challenge-unveils-winners-transforming-the-digital-landscape-for-small-business-owners) · [视频](https://www.apec.org/press/videos/2023/the-2023-apec-app-challenge) |
+| [EnViewSelector](https://github.com/leotyndale/EnViewSelector) | 轻量级 Android 文字选择与填充控件 | [博客](https://blog.imuxuan.com/) |
+| [EnVisibility](https://github.com/leotyndale/EnVisibility) | 轻量级 Android View 可见性监听组件（已归档） | [博客](https://blog.imuxuan.com/) |
+| [enwolf](https://github.com/leotyndale/enwolf) | 早期安卓安全扫描客户端 · 软著 2014SR195945 | [软著](https://banquan.tianyancha.com/rj/17cv4o5eec411564dbe50313fl1cv9c6) |
 
 </details>
 
