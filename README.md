@@ -8,6 +8,8 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories) [![Homepage](https://img.shields.io/badge/Profile-me.imuxuan.com-1E3A8A?style=flat-square)](https://me.imuxuan.com/) [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/) [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/) [![DevTools](https://img.shields.io/badge/Tools-Imuxuan_DevTools-059669?style=flat-square)](https://tools.imuxuan.com/) [![MUXUAN RECORDS](https://img.shields.io/badge/Music-MUXUAN_RECORDS-0F766E?style=flat-square)](https://music.163.com/#/artist?id=131451235)
 
+**Official Profiles**：[Personal Homepage (me.imuxuan.com)](https://me.imuxuan.com/) · [Google Developer Profile (Android GDE)](https://developers.google.com/profile/u/fly) · [ORCID](https://orcid.org/0009-0009-4583-7780) · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex Author](https://openalex.org/authors/A5165860519) · [Wikidata (Person Q142387674)](https://www.wikidata.org/wiki/Q142387674) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612) · [NetEase Cloud Music Artist](https://music.163.com/#/artist?id=131451235) · [imuxuan.com (Est. 2009)](https://imuxuan.com/) · [ForDeer Tech Blog](https://blog.imuxuan.com/) · [Imuxuan DevTools](https://tools.imuxuan.com/)
+
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
