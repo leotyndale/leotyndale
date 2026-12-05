@@ -27,7 +27,7 @@
     <td align="center" valign="top" width="25%">
       <a href="https://travelerscenturyclub.org/"><img src="./assets/card_tcc_v3.jpg" width="185" alt="Travelers Century Club Membership Card" /></a><br />
       <b>TCC 世纪俱乐部</b><br />
-      <sub>No. 7344 · 游历 130+ 国</sub><br />
+      <sub>游历 130+ 国 · 143 目的地</sub><br />
       <sub><a href="https://travelerscenturyclub.org/">官网</a> · <a href="https://imuxuan.com/">游记</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
@@ -47,7 +47,7 @@
 - **`2021.03 - 2025.07`** · 阿里巴巴集团（Alibaba.com） · 无线开发专家
 - **`2016.03 - 2021.03`** · 网易（架构组） · 资深 Android 工程师
 
-- **杭州市高层次人才（E 类）**：证书号 `E00108326`（2023 年 5 月认定）
+- **杭州市高层次人才（E 类）**：2023 年 5 月认定
 
 #### 核心开源代表项目（AI Agent · 跨端架构 · 大模型安全 · 语料工具）
 
@@ -164,17 +164,17 @@
 | 学会 / 组织 | 精确头衔 | 核心核验 |
 | --- | --- | --- |
 | **[Google 开发者专家（Android GDE）](https://developers.google.com/profile/u/fly)** | `Expert` | 大中华区第 4 / 全球第 122 |
-| **[Sigma Xi 科学研究荣誉学会](https://www.sigmaxi.org/)** | `Full Member` | 正式会员 · #20269996684 |
-| **[IEEE 电气与电子工程师协会](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)** | `Member` | #103016257 · YP / SIGHT / 8 Councils |
-| **[ACM 国际计算机学会](https://www.acm.org/)** | `Professional Member` | 专业会员 · #7973366 |
-| **[CCF 中国计算机学会](https://www.ccf.org.cn/)** | `Professional Member` | 专业会员 · #A77441M |
-| **[美国科学促进会（AAAS）](https://www.aaas.org/)** | `Member (Section T)` | 信息计算与通信学部 · #61348066 |
-| **[美国物理学会（APS）](https://www.aps.org/)** | `Student Member` | 学生会员 · #62260338 |
-| **[美国统计学会（ASA）](https://www.amstat.org/)** | `Member` | 正式会员 · #280104（至 2027-12） |
-| **[中国运筹学会（ORSC）](https://www.orsc.org.cn/)** | `Member` | 正式会员 · #S390038146M |
-| **[中国密码学会（CACR）](https://www.cacrnet.org.cn/)** | `Student Member` | 学生会员 · #CACR-P-2603069 |
+| **[Sigma Xi 科学研究荣誉学会](https://www.sigmaxi.org/)** | `Full Member` | 正式会员 · 2026-12 当选 |
+| **[IEEE 电气与电子工程师协会](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612)** | `Member` | R10 北京 · YP / SIGHT / 8 Councils |
+| **[ACM 国际计算机学会](https://www.acm.org/)** | `Professional Member` | 专业会员 |
+| **[CCF 中国计算机学会](https://www.ccf.org.cn/)** | `Professional Member` | 专业会员 |
+| **[美国科学促进会（AAAS）](https://www.aaas.org/)** | `Member (Section T)` | 信息计算与通信学部（Section T） |
+| **[美国物理学会（APS）](https://www.aps.org/)** | `Student Member` | 学生会员 |
+| **[美国统计学会（ASA）](https://www.amstat.org/)** | `Member` | 正式会员（至 2027-12） |
+| **[中国运筹学会（ORSC）](https://www.orsc.org.cn/)** | `Member` | 正式会员 |
+| **[中国密码学会（CACR）](https://www.cacrnet.org.cn/)** | `Student Member` | 学生会员 · 2026-12 获批 |
 | **[中国图象图形学学会（CSIG）](https://www.csig.org.cn/)** | `Ordinary Member` | 普通会员 · 2026-12 获批 |
-| **[中国人工智能学会（CAAI）](https://www.caai.cn/)** | `Student Member` | #CAAI2026C12838 · 4 个专委会 |
+| **[中国人工智能学会（CAAI）](https://www.caai.cn/)** | `Student Member` | 4 个专委会（AI 伦理与安全等） |
 | **[Python 软件基金会（PSF）](https://www.python.org/psf/)** | `Basic Member` | Basic Member · 2026-12 激活 |
 
 - **技术专著**：**《移动开发架构设计实战》**（电子工业出版社，ISBN `9787121375071` · [豆瓣](https://book.douban.com/subject/34872142/) · [京东](https://item.jd.com/12730926.html) · [Wikidata](https://www.wikidata.org/wiki/Q142387640) · [源码](https://github.com/leotyndale/AppArchitecture) · [勘误](https://blog.imuxuan.com/archives/116) · [培养方案](https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953) · [百科](https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98)）— 电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目，获清华大学、北京大学、中国科学院大学、浙江大学等十余所高校图书馆纸本馆藏收录。
@@ -193,7 +193,7 @@
 - **河北经贸大学**（硕士必读书目）— 计算机科学与技术专业硕士学位研究生培养方案必读书目 · [培养方案](https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953) · [百科](https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98)
 - **更多高校图书馆**（纸本馆藏 / 推荐）— 湖南大学、南京信息工程大学（`TN929.53/920`）、安徽职业技术大学、浙江工商大学、东北林业大学、泉州师范学院、河南城建学院等 · [安职大](https://www.uta.edu.cn/tsg/2020/1030/c1800a96515/page.htm)
 
-**所属 IEEE 技术委员会（Member #103016257 · R10 Beijing Section · YP / SIGHT / 8 个 Technical Councils）**：
+**所属 IEEE 技术委员会（R10 Beijing Section · YP / SIGHT / 8 个 Technical Councils）**：
 
 - **智能感知与识别**：[IEEE Biometrics Council](https://ieee-biometrics.org/)（生物识别） · IEEE Sensors Council（传感器）
 - **系统架构与电子设计**：IEEE Systems Council（系统工程） · [IEEE Council on Electronic Design Automation (CEDA)](https://ieee-ceda.org/)（电子设计自动化）
@@ -297,12 +297,12 @@
 | **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)** | `WS3 & WS4 Participant` | OASIS CLA · WS3 风险治理 & WS4 Agent |
 | **[云安全联盟（CSA）](https://cloudsecurityalliance.org/research/working-groups/ai-safety)** | `Research WG & Open Reviewer` | AI Safety & AARM · v0.4 评审 5 条意见 |
 | **[OpenSSF（Linux 基金会）](https://openssf.org/groups/ai-ml-security/)** | `Working Group Contributor` | AI/ML Security WG & SAFE-MCP SIG |
-| **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)** | `Participant` | W3C #181536 · IETF QUIC/TLS/CFRG |
+| **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)** | `Participant` | W3C WebML · IETF QUIC/TLS/CFRG |
 | **[WHO-ITU-WIPO GI-AI4H](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)** | `Participant` | 4 组获批：fgai4h, fgeai, fgai4htgpsy, fgai4htgtm |
 | **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)** | `Participant` | 获批 4 组：fgtida / wg0 / wg1 / wg2 |
 | **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)** | `AIWS Contributor` | AI Work Stream 个人贡献者 |
 | **[JMIR 期刊同行评审](https://www.jmir.org/)** | `Peer Reviewer` | ORCID 认证 · 首篇 ms#115313 已交 |
-| **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** | `Volunteer Reviewer Pool (#406023)` | SCI/SCIE 志愿审稿人池 · ORCID 已绑定 |
+| **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** | `Volunteer Reviewer Pool` | SCI/SCIE 志愿审稿人池 · ORCID 已绑定 |
 | **[JOSS 开源软件期刊](https://joss.theoj.org/)** | `Volunteer Software Reviewer` | Reviewer Pool · GitHub & ORCID 认证 |
 
 <details>
@@ -311,16 +311,16 @@
 - **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)**（Coalition for Secure AI (CoSAI · OASIS)） — `WS3 & WS4 Participant` · OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）
 - **[云安全联盟（CSA）](https://cloudsecurityalliance.org/research/working-groups/ai-safety)**（Cloud Security Alliance (CSA)） — `Research WG Volunteer Contributor & Open Peer Reviewer` · 参与 AI Safety 与 AARM 工作组；Cyber Defender Models (v0.4) 公开评审已提交 5 条同行意见（2026-12-05）
 - **[OpenSSF（Linux 基金会）](https://openssf.org/groups/ai-ml-security/)**（OpenSSF (Linux Foundation)） — `Working Group Contributor` · Working Group Contributor（AI/ML Security WG & SAFE-MCP SIG）
-- **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)**（W3C WebML CG & IETF QUIC） — `Participant` · W3C Web Machine Learning Community Group（#181536）& IETF（quic / masque / cfrg / tls / httpbis）
+- **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)**（W3C WebML CG & IETF QUIC） — `Participant` · W3C Web Machine Learning Community Group & IETF（quic / masque / cfrg / tls / httpbis）
 - **[WHO-ITU-WIPO GI-AI4H](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)**（WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H)） — `Participant` · 4 个已获批工作组：fgai4h、fgeai、fgai4htgpsy（精神医学）、fgai4htgtm（传统医学）
-- **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)**（ITU-T Focus Group (FG-TIDA)） — `Participant` · fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批（Reg. 75191445-10-TEBD）
+- **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)**（ITU-T Focus Group (FG-TIDA)） — `Participant` · fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批
 - **[亚太互联网络政策组（APNIC Policy SIG）](https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)**（APNIC Policy SIG） — `Community Participant` · 亚太区互联网地址资源政策工作组活跃订阅成员（sig-policy@lists.apnic.net）
-- **[亚洲开发银行顾问库（ADB CMS）](https://cms.adb.org/)**（Asian Development Bank (ADB) CMS） — `Registered Individual Consultant` · 在册个人独立顾问（CMS #294819，信息技术方向）
+- **[亚洲开发银行顾问库（ADB CMS）](https://cms.adb.org/)**（Asian Development Bank (ADB) CMS） — `Registered Individual Consultant` · 在册个人独立顾问（ADB 顾问库，信息技术方向）
 - **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)**（GA4GH (Global Alliance for Genomics and Health)） — `Individual Contributor & Work Stream Participant` · Individual Contributor & Work Stream Participant（AI Work Stream）
 - **[国际互联网协会（ISOC）](https://www.internetsociety.org/)**（Internet Society (ISOC)） — `Global Individual Member` · Global Individual Member（Cybersecurity SIG）
 - **[国际研究数据联盟（RDA）& INGSA](https://www.rd-alliance.org/)**（Research Data Alliance (RDA) & INGSA） — `Member` · RDA 个人会员（加入 AI in Research 等 3 个工作组）& 国际政府科学咨询网络（INGSA）会员
 - **[JMIR 期刊同行评审](https://www.jmir.org/)**（JMIR Publications Peer Reviewer） — `Peer Reviewer` · ORCID 认证审稿人（首篇同行评审 ms#115313 已提交）
-- **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** — `Volunteer Reviewer Pool (#406023)` · Volunteer Reviewer Pool (#406023 · Reviewer Match 审稿人池，ORCID 0009-0009-4583-7780 已绑定)
+- **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** — `Volunteer Reviewer Pool` · Volunteer Reviewer Pool（Reviewer Match 审稿人池，ORCID 0009-0009-4583-7780 已绑定）
 - **[JOSS 开源软件期刊](https://joss.theoj.org/)**（JOSS (Journal of Open Source Software)） — `Volunteer Software Reviewer` · Volunteer Software Reviewer（JOSS Reviewer Pool · GitHub & ORCID 认证）
 - **[PREreview 开放预印本评审](https://prereview.org/)**（PREreview） — `ORCID-Verified Open Preprint Reviewer` · ORCID-Verified Open Preprint Reviewer（ORCID 0009-0009-4583-7780）
 
@@ -376,8 +376,8 @@
 <a id="05-footprint"></a>
 ### 05 · 全球探索、感官田野与精致餐饮年鉴 | Global Exploration & Gastronomy Fieldwork
 
-- **[TCC 世纪俱乐部（Travelers' Century Club）](https://travelerscenturyclub.org/)**：`Full Member` · No. 7344 · 游历 130+ 国（143 TCC 目的地）
-- **[NomadMania 全球旅行者档案](https://nomadmania.com/profile/89478/)**：`Member #89478` · Profile #89478 · 127 UN 国 / 130 NM 条目
+- **[TCC 世纪俱乐部（Travelers' Century Club）](https://travelerscenturyclub.org/)**：`Full Member` · 游历 130+ 国（143 TCC 目的地）
+- **[NomadMania 全球旅行者档案](https://nomadmania.com/profile/89478/)**：`Verified Member` · 127 UN 国 / 130 NM 条目
 - **国际马拉松完赛**：2015 深圳国际马拉松半程（21.0975 km）& 2016 北京国际马拉松完赛
 
 #### 大众点评“李良逸” · 12 年独立餐饮田野语料（站内搜索“李良逸” · 全程零商业赞助）
