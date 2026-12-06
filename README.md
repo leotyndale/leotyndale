@@ -184,6 +184,8 @@
 | **[中国密码学会（CACR）](https://www.cacrnet.org.cn/)** | `Student Member` | 学生会员 · 2026-12 获批 |
 | **[中国图象图形学学会（CSIG）](https://www.csig.org.cn/)** | `Ordinary Member` | 普通会员 · 2026-12 获批 |
 | **[中国人工智能学会（CAAI）](https://www.caai.cn/)** | `Student Member` | 4 个专委会（AI 伦理与安全等） |
+| **[中国中文信息学会（CIPS）](https://www.cipsc.org.cn/)** | `Student Member` | 学生会员（#B22S85645 · 有效期至 2027-12-31） |
+| **[音频工程协会（AES）](https://www.aes.org/)** | `Student Member` | 学生会员（#2054801 · 有效期至 2027-12-05） |
 | **[Python 软件基金会（PSF）](https://www.python.org/psf/)** | `Basic Member` | Basic Member · 2026-12 激活 |
 
 - **技术专著**：**《移动开发架构设计实战》**（电子工业出版社，ISBN `9787121375071` · [豆瓣](https://book.douban.com/subject/34872142/) · [京东](https://item.jd.com/12730926.html) · [Wikidata](https://www.wikidata.org/wiki/Q142387640) · [源码](https://github.com/leotyndale/AppArchitecture) · [勘误](https://blog.imuxuan.com/archives/116) · [培养方案](https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953) · [百科](https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98)）— 电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目，获清华大学、北京大学、中国科学院大学、浙江大学等十余所高校图书馆纸本馆藏收录。
