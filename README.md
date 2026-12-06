@@ -300,6 +300,9 @@
 
 - [Mental-Health Narrative Integrity vs. Over-Refusal in Large Language Models: Empirical Observations and a Zero-Disk-Persistence Local Architecture](https://doi.org/10.5281/zenodo.24734909) — `10.5281/zenodo.24734909`（大语言模型中的心理健康叙事完整性与过度拒答：实证观察与零落盘本地 MCP 架构 · Zenodo 预印本（AI 安全与零落盘隐私架构））
 - [Anti-Sycophancy Psychometric Auditing for LLM-Assisted Self-Analysis: Eliminating "Measurement Flattery" in Qualitative Profiling](https://doi.org/10.5281/zenodo.24734929) — `10.5281/zenodo.24734929`（面向大模型辅助自我分析的反谄媚心理测量审计：消除定性画像中的“测量奉承” · Zenodo 预印本（心理测量与大模型对齐））
+- [Quantitative Fieldwork Methodology and Spatial Sampling Audit for Global Fine-Dining Assessment (Technical Companion Report)](https://doi.org/10.5281/zenodo.24867238) — `10.5281/zenodo.24867238`（全球高端餐饮评估的量化田野方法论与空间抽样审计（技术伴侣报告） · Zenodo 技术报告（计算美食学与空间抽样））
+- [Acoustic Metrics, Pitch-Gate Screening, and Loudness-Normalized Mastering for Non-Magnetic AI Vocal Production (Technical Companion Report)](https://doi.org/10.5281/zenodo.24867246) — `10.5281/zenodo.24867246`（面向非磁性 AI 人声制作的声学指标、音高门控筛查与响度归一化母带处理（技术伴侣报告） · Zenodo 技术报告（声学信号处理与歌声合成））
+- [Zero-Disk Personal Memory Protocol: SAFE-MCP Threat Matrix, Progressive JSON-RPC Disclosure, and CJK FTS5 Recall Boundaries (Technical Companion Report)](https://doi.org/10.5281/zenodo.24867250) — `10.5281/zenodo.24867250`（零落盘个人记忆协议：SAFE-MCP 威胁矩阵、渐进式 JSON-RPC 披露与中日韩 FTS5 召回边界（技术伴侣报告） · Zenodo 技术报告（本地优先 MCP 与隐私工程））
 
 #### 核心国际标准组织、开源安全工作组与学术审稿职务
 
