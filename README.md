@@ -371,6 +371,7 @@
 | --- | --- | --- |
 | **MXR-001** · 《MERIDIAN 130（子午线 130）》 | 6 首录音室专辑 · Melodic Techno（已上线） | [网易云音乐](https://music.163.com/#/album?id=412671742) · [Audiomack](https://audiomack.com/leotyndale/album/meridian-130) · [MusicBrainz](https://musicbrainz.org/release/0501662d-d2fb-4f39-8350-2faa86cbe00e) |
 | **MXR-002** · 《TRANSIT & RESPITE（过境与喘息）》 | 6 首录音室专辑 · SQ 无损发行（已上线） | [网易云音乐](https://music.163.com/#/album?id=413485302) · [MusicBrainz](https://musicbrainz.org/release/cfc5ab7c-06a2-4fbd-94d7-099a1713ebeb) |
+| **MXR-003** · 《CHRONICLE OF THE DRAGON SPINE（龙脊志）》 | 6 首录音室专辑 · SQ 无损国风电子（已上线） | [网易云音乐](https://music.163.com/#/album?id=413941970) · [MusicBrainz](https://musicbrainz.org/release/a983d477-6b1c-4ad3-8a53-211a793a6922) |
 | **音乐人官方主页** | Yunpeng Li · 李良逸（多平台同步档案） | [网易云音乐](https://music.163.com/#/artist?id=131451235) · [MusicBrainz](https://musicbrainz.org/artist/ea53f350-2079-4ec6-8409-24fa50382598) · [YouTube](https://www.youtube.com/@LeoTyndale) · [Audiomack](https://audiomack.com/leotyndale) · [BandLab](https://www.bandlab.com/leotyndale) |
 
 <details>
