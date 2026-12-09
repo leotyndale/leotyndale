@@ -181,6 +181,7 @@
 | **[美国物理学会（APS）](https://www.aps.org/)** | `Student Member` | 学生会员 |
 | **[美国统计学会（ASA）](https://www.amstat.org/)** | `Member` | 正式会员（至 2027-12） |
 | **[中国运筹学会（ORSC）](https://www.orsc.org.cn/)** | `Member` | 正式会员 |
+| **[中国仿真学会（CSF）](http://www.csf-sim.org.cn/)** | `Ordinary Member` | 正式会员（#E549918226M · 有效期至 2027-12-07） |
 | **[中国密码学会（CACR）](https://www.cacrnet.org.cn/)** | `Student Member` | 学生会员 · 2026-12 获批 |
 | **[中国图象图形学学会（CSIG）](https://www.csig.org.cn/)** | `Ordinary Member` | 普通会员 · 2026-12 获批 |
 | **[中国人工智能学会（CAAI）](https://www.caai.cn/)** | `Student Member` | 4 个专委会（AI 伦理与安全等） |
