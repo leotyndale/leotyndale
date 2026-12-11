@@ -10,6 +10,11 @@
 
 **Official Profiles**：[Personal Homepage (me.imuxuan.com)](https://me.imuxuan.com/) · [Google Developer Profile (Android GDE)](https://developers.google.com/profile/u/fly) · [ORCID](https://orcid.org/0009-0009-4583-7780) · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex Author](https://openalex.org/authors/A5165860519) · [Wikidata (Person Q142387674)](https://www.wikidata.org/wiki/Q142387674) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612) · [NetEase Cloud Music Artist](https://music.163.com/#/artist?id=131451235) · [imuxuan.com (Est. 2009)](https://imuxuan.com/) · [ForDeer Tech Blog](https://blog.imuxuan.com/) · [Imuxuan DevTools](https://tools.imuxuan.com/) · [DEV Community](https://dev.to/leotyndale)
 
+### Production Kits & Architecture Advisory
+
+- **[Local-First AI Coding 隐私记忆与企业脱敏实战套件](https://tools.imuxuan.com/chat-memory/?utm_source=github&utm_medium=profile&utm_campaign=leotyndale)** — 6 端 IDE 无锁 SQLite 热备份、40+ 确定性密钥/PII 脱敏规则与 SAFE-MCP 企业安全核查表（¥69 / $19）。
+- **[Android / 跨端高并发架构与端侧 AI 排障实战包 & GDE 异步架构体检](https://tools.imuxuan.com/kits/?utm_source=github&utm_medium=profile&utm_campaign=leotyndale)** — APK/AAB 包体诊断器、多分辨率 `dimens`/Compose 生成器、端侧量化矩阵与 48h 脱敏异步架构体检（¥79 / $29 套件；¥999 / $199 体检，严守非竞业边界，不涉足出行/网约车/金融科技领域）。
+
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
