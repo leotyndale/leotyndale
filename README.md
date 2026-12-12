@@ -2,13 +2,13 @@
 
 移动、跨端与端侧 AI 架构师 · 北京大学软件与微电子学院 · Google Developer Expert (Android) · Sigma Xi Full Member · IEEE / ACM / CCF Member · 《移动开发架构设计实战》作者 · TCC 世纪俱乐部会员
 
-**Quick Jump**：[01 · 工程架构与开源专利](#01-engineering) · [02 · 学术专著、学会与学校荣誉](#02-academia) · [03 · AI 安全、国际标准与审稿](#03-ai-governance) · [04 · 文学出版、独立音乐与沐暄生态](#04-creative) · [05 · 全球探索与精致餐饮年鉴](#05-footprint)
+**Quick Jump**：[01 · 工程架构与开源专利](#01-engineering) · [02 · 出版著作（5 部）、学术与学会](#02-academia) · [03 · AI 安全、国际标准与审稿](#03-ai-governance) · [04 · 独立音乐与沐暄生态](#04-creative) · [05 · 全球探索与精致餐饮年鉴](#05-footprint)
 
 [![PKU SSM](https://img.shields.io/badge/PKU-Software_%26_Microelectronics-8C0000?style=flat-square)](https://ss.pku.edu.cn/) [![Android GDE](https://img.shields.io/badge/Google-Android_GDE-1f2937?style=flat-square&logo=google&logoColor=white)](https://developers.google.com/profile/u/fly) [![Sigma Xi](https://img.shields.io/badge/Sigma_Xi-Full_Member-1E3A8A?style=flat-square)](https://www.sigmaxi.org/) [![IEEE Member](https://img.shields.io/badge/IEEE-Member_(Beijing_Section)-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612) [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4583--7780-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4583-7780) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Yunpeng_Li-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) [![OpenAlex](https://img.shields.io/badge/OpenAlex-A5165860519-C53030?style=flat-square)](https://openalex.org/authors/A5165860519) [![Wikidata](https://img.shields.io/badge/Wikidata-Q142387674-006699?style=flat-square&logo=wikidata&logoColor=white)](https://www.wikidata.org/wiki/Q142387674)
 
-[![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories) [![Homepage](https://img.shields.io/badge/Profile-me.imuxuan.com-1E3A8A?style=flat-square)](https://me.imuxuan.com/) [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/) [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/) [![DevTools](https://img.shields.io/badge/Tools-Imuxuan_DevTools-059669?style=flat-square)](https://tools.imuxuan.com/) [![MUXUAN RECORDS](https://img.shields.io/badge/Music-MUXUAN_RECORDS-0F766E?style=flat-square)](https://music.163.com/#/artist?id=131451235)
+[![GitHub Stars](https://img.shields.io/github/stars/leotyndale?affiliations=OWNER&style=flat-square&label=Stars&color=334155)](https://github.com/leotyndale?tab=repositories) [![Homepage](https://img.shields.io/badge/Profile-me.imuxuan.com-1E3A8A?style=flat-square)](https://me.imuxuan.com/) [![Blog](https://img.shields.io/badge/Blog-ForDeer-334155?style=flat-square)](https://blog.imuxuan.com/) [![Website](https://img.shields.io/badge/Web-imuxuan.com-334155?style=flat-square)](https://imuxuan.com/) [![DevTools](https://img.shields.io/badge/Tools-Imuxuan_DevTools-059669?style=flat-square)](https://tools.imuxuan.com/) [![MUXUAN RECORDS](https://img.shields.io/badge/Music-MUXUAN_RECORDS-0F766E?style=flat-square)](https://music.163.com/#/artist?id=131451235) [![Amazon Books](https://img.shields.io/badge/Amazon_KDP-2_English_Books-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HVBYZ1J5) [![Douban](https://img.shields.io/badge/Douban-Author_Profile-007722?style=flat-square&logo=douban&logoColor=white)](https://www.douban.com/people/tyndale/)
 
-**Official Profiles**：[Personal Homepage (me.imuxuan.com)](https://me.imuxuan.com/) · [Google Developer Profile (Android GDE)](https://developers.google.com/profile/u/fly) · [ORCID](https://orcid.org/0009-0009-4583-7780) · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex Author](https://openalex.org/authors/A5165860519) · [Wikidata (Person Q142387674)](https://www.wikidata.org/wiki/Q142387674) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612) · [NetEase Cloud Music Artist](https://music.163.com/#/artist?id=131451235) · [imuxuan.com (Est. 2009)](https://imuxuan.com/) · [ForDeer Tech Blog](https://blog.imuxuan.com/) · [Imuxuan DevTools](https://tools.imuxuan.com/) · [DEV Community](https://dev.to/leotyndale)
+**Official Profiles**：[Personal Homepage (me.imuxuan.com)](https://me.imuxuan.com/) · [Google Developer Profile (Android GDE)](https://developers.google.com/profile/u/fly) · [ORCID](https://orcid.org/0009-0009-4583-7780) · [Google Scholar](https://scholar.google.com/citations?user=8HkGFOYAAAAJ) · [OpenAlex Author](https://openalex.org/authors/A5165860519) · [Wikidata (Person Q142387674)](https://www.wikidata.org/wiki/Q142387674) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/YunpengLi1223612) · [NetEase Cloud Music Artist](https://music.163.com/#/artist?id=131451235) · [imuxuan.com (Est. 2009)](https://imuxuan.com/) · [ForDeer Tech Blog](https://blog.imuxuan.com/) · [Imuxuan DevTools](https://tools.imuxuan.com/) · [Douban Creator Profile (豆瓣个人主页)](https://www.douban.com/people/tyndale/) · [Douban Author (豆瓣人物页)](https://www.douban.com/personage/35306729/) · [DEV Community](https://dev.to/leotyndale)
 
 ### Production Kits & Architecture Advisory
 
@@ -196,6 +196,48 @@
 | **[音频工程协会（AES）](https://www.aes.org/)** | `Student Member` | 学生会员 · 有效期至 2027-12-05 |
 | **[Python 软件基金会（PSF）](https://www.python.org/psf/)** | `Basic Member` | Basic Member · 2026-12 激活 |
 
+<a id="books-shelf"></a>
+#### 公开出版著作（共 5 部：中文 3 部 + Amazon KDP 英文 2 部） | Published Books
+
+**作者与书目档案**：[豆瓣个人主页（图书创作者 · 李良逸）](https://www.douban.com/people/tyndale/) · [豆瓣作者人物页（李云鹏 Leo Tyndale）](https://www.douban.com/personage/35306729/)
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://book.douban.com/subject/34872142/"><img src="./assets/book_arch.jpg" width="130" alt="移动开发架构设计实战" /></a><br />
+      <b>《移动开发架构设计实战》</b><br />
+      <sub>电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目 · ISBN 9787121375071</sub><br />
+      <sub><a href="https://book.douban.com/subject/34872142/">豆瓣</a> · <a href="https://item.jd.com/12730926.html">京东</a> · <a href="https://www.wikidata.org/wiki/Q142387640">Wikidata</a> · <a href="https://github.com/leotyndale/AppArchitecture">源码</a> · <a href="https://blog.imuxuan.com/archives/116">勘误</a> · <a href="https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953">培养方案</a> · <a href="https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98">百科</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.amazon.com/dp/B0HVBYZ1J5"><img src="./assets/book_on_my_own_tab.jpg" width="130" alt="On My Own Tab: 492 Fine-Dining Rooms in 47 Cities" /></a><br />
+      <b>《On My Own Tab》</b><br />
+      <sub>英文精致餐饮田野实证专著 · 47 城 492 家餐厅 · Kindle & 平装版 · ISBN 9798148971009</sub><br />
+      <sub><a href="https://www.amazon.com/dp/B0HVBYZ1J5">Kindle</a> · <a href="https://www.amazon.com/dp/B0HVJ7Q476">平装版</a> · <a href="https://doi.org/10.5281/zenodo.24867238">伴随白皮书</a> · <a href="https://leotyndale.github.io/etoile-almanach/">ÉTOILE 年鉴</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.amazon.com/dp/B0HVGYS92C"><img src="./assets/book_dry_signal.jpg" width="130" alt="Dry Signal, Clean Mix: Vocal Separation, Seed-VC Cloning, and Mastering" /></a><br />
+      <b>《Dry Signal, Clean Mix》</b><br />
+      <sub>英文音频工程与 AI 歌声克隆专著 · Seed-VC 与母带工程 · Kindle & 平装版 · ISBN 9798148971665</sub><br />
+      <sub><a href="https://www.amazon.com/dp/B0HVGYS92C">Kindle</a> · <a href="https://www.amazon.com/dp/B0HVKGFGWK">平装版</a> · <a href="https://doi.org/10.5281/zenodo.24867246">伴随白皮书</a> · <a href="https://musicbrainz.org/label/60446332-d379-4987-bd04-c80c9f71420c">沐暄唱片</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://book.douban.com/subject/33396194/"><img src="./assets/book_wmk.jpg" width="130" alt="嵬魅枯影" /></a><br />
+      <b>《嵬魅枯影》</b><br />
+      <sub>长篇奇幻小说 · 当代文化艺术出版社 · ISBN 9789887955900</sub><br />
+      <sub><a href="https://book.douban.com/subject/33396194/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://book.douban.com/subject/33409132/"><img src="./assets/book_youth.jpg" width="130" alt="青春进行时" /></a><br />
+      <b>《青春进行时》</b><br />
+      <sub>校园青春文学 · 时代经典出版社 · ISBN 9789887954941</sub><br />
+      <sub><a href="https://book.douban.com/subject/33409132/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
+    </td>
+  </tr>
+</table>
+
 - **技术专著**：**《移动开发架构设计实战》**（电子工业出版社，ISBN `9787121375071` · [豆瓣](https://book.douban.com/subject/34872142/) · [京东](https://item.jd.com/12730926.html) · [Wikidata](https://www.wikidata.org/wiki/Q142387640) · [源码](https://github.com/leotyndale/AppArchitecture) · [勘误](https://blog.imuxuan.com/archives/116) · [培养方案](https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953) · [百科](https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98)）— 电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目，获清华大学、北京大学、中国科学院大学、浙江大学等十余所高校图书馆纸本馆藏收录。
 - **特邀系列课程**：[《程序员的向上管理法》](https://coding.imooc.com/class/580.html)（慕课网官方特邀录制 · 工程师职业成长、研发效能对齐与职场沟通方法论）
 - **2014《科学中国人》一作论文 & V-Human 数字人**：发表 CPTI（9 种中医体质 × 16 型 MBTI）跨学科论文（CN11-3292/G3 第 10 期），并构建 V-Human 三维数字人模型获全国移动互联网创新百强
@@ -361,28 +403,7 @@
 <a id="04-creative"></a>
 ### 04 · 文学出版、独立音乐厂牌与沐暄生态 | Literature, Independent Music & Web Ecosystem
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://book.douban.com/subject/34872142/"><img src="./assets/book_arch.jpg" width="135" alt="移动开发架构设计实战" /></a><br />
-      <b>《移动开发架构设计实战》</b><br />
-      <sub>电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目 · ISBN 9787121375071</sub><br />
-      <sub><a href="https://book.douban.com/subject/34872142/">豆瓣</a> · <a href="https://item.jd.com/12730926.html">京东</a> · <a href="https://www.wikidata.org/wiki/Q142387640">Wikidata</a> · <a href="https://github.com/leotyndale/AppArchitecture">源码</a> · <a href="https://blog.imuxuan.com/archives/116">勘误</a> · <a href="https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953">培养方案</a> · <a href="https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98">百科</a></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://book.douban.com/subject/33396194/"><img src="./assets/book_wmk.jpg" width="135" alt="嵬魅枯影" /></a><br />
-      <b>《嵬魅枯影》</b><br />
-      <sub>长篇奇幻小说 · 当代文化艺术出版社 · ISBN 9789887955900</sub><br />
-      <sub><a href="https://book.douban.com/subject/33396194/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://book.douban.com/subject/33409132/"><img src="./assets/book_youth.jpg" width="135" alt="青春进行时" /></a><br />
-      <b>《青春进行时》</b><br />
-      <sub>校园青春文学 · 时代经典出版社 · ISBN 9789887954941</sub><br />
-      <sub><a href="https://book.douban.com/subject/33409132/">豆瓣</a> · <a href="https://imuxuan.com/">沐暄公益网</a></sub>
-    </td>
-  </tr>
-</table>
+> 全部 **5 部公开出版著作**（含 3 部中文书 + 2 部 Amazon KDP 英文专著封面与购买入口）见上方 [公开出版著作书架](#books-shelf)，中文书目与书评同步收录于 [豆瓣个人主页（李良逸）](https://www.douban.com/people/tyndale/)。
 
 - **吉林省作家协会 / 青年文学与科普荣誉**：吉林省青少年作家协会会员（2009）、2010 全球最具影响力中文文学小说论坛 100 强第 4 名、2013 全国大学生科普创作大赛第 9 名（前 0.83%）
 
