@@ -376,7 +376,7 @@
 | **[JOSS 开源软件期刊](https://joss.theoj.org/)** | `Volunteer Software Reviewer` | Reviewer Pool · GitHub & ORCID 认证 |
 
 <details>
-<summary>展开核验：全部 24 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
+<summary>展开核验：全部 29 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
 
 - **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)**（Coalition for Secure AI (CoSAI · OASIS)） — `WS3 & WS4 Participant` · OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）；RFC #400/#401 建议获作者采纳，#405 独立 Ed25519 复算审计获 Pattern 2 PR 联署邀约
 - **[内容真实性倡议组织（CAI）](https://contentauthenticity.org/)**（Content Authenticity Initiative (CAI)） — `Member` · 正式批准会员 · 公开会员名录（2026-12 获批）
@@ -391,6 +391,9 @@
 - **[亚太互联网络政策组（APNIC Policy SIG）](https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)**（APNIC Policy SIG） — `Community Participant` · 亚太区互联网地址资源政策工作组活跃订阅成员（sig-policy@lists.apnic.net）
 - **[亚洲开发银行顾问库（ADB CMS）](https://cms.adb.org/)**（Asian Development Bank (ADB) CMS） — `Registered Individual Consultant` · 在册个人独立顾问（ADB 顾问库，信息技术方向）
 - **[加勒比开发银行顾问库（CDB BRIDGE）](https://bridge.caribank.org/)**（Caribbean Development Bank (CDB) BRIDGE） — `Registered Individual Consultant` · 在册个人独立顾问（加勒比开发银行 BRIDGE 顾问库 #BRIDGE383，数字化转型与 ICT 方向）
+- **[非洲开发银行顾问库（AfDB Fieldglass）](https://afdb1.fcp.eu.fieldglass.cloud.sap/)**（African Development Bank (AfDB) SAP Fieldglass） — `Registered Individual Consultant` · 在册个人独立顾问（非洲开发银行 SAP Fieldglass 独立顾问库，档案已完备生效）
+- **[加勒比生物多样性基金蓝色经济中心（CBF）](https://blueeconomyhub.caribbeanbiodiversityfund.org/)**（Caribbean Biodiversity Fund (CBF) Blue Economy Hub） — `Registered Expert` · 加勒比生物多样性基金（CBF）蓝色经济中心专家名录注册专家（海洋科技创新与数字公共品方向）
+- **[新加坡资媒局开放创新平台（IMDA OIP）](https://www.openinnovation.gov.sg/)**（Singapore IMDA Open Innovation Platform (OIP)） — `Registered Challenge Solver` · 新加坡资讯通信媒体发展局（IMDA）开放创新平台（OIP）注册 Challenge Solver（生成式 AI、机器学习与网络安全方向）
 - **[联合国全球市场（UNGM）](https://www.ungm.org/)**（UN Global Marketplace (UNGM)） — `Registered Individual Consultant (Basic Level)` · 在册个人独立顾问（Basic Level · 覆盖 ILO / WIPO / IOM）
 - **[欧盟 Horizon Europe 独立专家库](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)**（EU Funding & Tenders Portal — Horizon Europe） — `Registered Independent Expert Candidate` · 欧盟 Horizon Europe 科研与创新独立专家数据库在册候选专家（未获正式签约评估任务前不列入欧盟合同专家名录）
 - **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)**（GA4GH (Global Alliance for Genomics and Health)） — `Individual Contributor & Work Stream Participant` · Individual Contributor & Work Stream Participant（AI Work Stream）
@@ -402,6 +405,8 @@
 - **[JOSS 开源软件期刊](https://joss.theoj.org/)**（JOSS (Journal of Open Source Software)） — `Volunteer Software Reviewer` · Volunteer Software Reviewer（JOSS Reviewer Pool · GitHub & ORCID 认证）
 - **[PREreview 开放预印本评审](https://prereview.org/)**（PREreview） — `ORCID-Verified Open Preprint Reviewer` · ORCID-Verified Open Preprint Reviewer（ORCID 0009-0009-4583-7780）
 - **[罗马尼亚国家科研局 BrainMap 专家库](https://www.brainmap.ro/yunpeng-li)**（Romania UEFISCDI BrainMap） — `Registered Researcher & Scientific Reviewer` · 罗马尼亚国家高教与科研创新署（UEFISCDI）BrainMap 注册研究者与科学评审候选人（UEF-ID: U-2600-075K-0001）
+- **[塞浦路斯研究与创新基金会（RIF IRIS）评审库](https://iris.research.org.cy/)**（Cyprus RIF IRIS Evaluator Roster） — `Registered Independent Evaluator Candidate` · 塞浦路斯研究与创新基金会（RIF）IRIS 独立评审专家库在册候选人（IRID: 83897，已提交完整英文科研履历与 45 项专长分类）
+- **[哥伦比亚科技部 CvLAC 国家研究者名录](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002565025)**（Colombia MinCiencias CvLAC） — `Registered Researcher` · 哥伦比亚科学、技术与创新部（MinCiencias）Scienti CvLAC 国家研究者履历名录注册研究者（cod_rh: 0002565025）
 
 </details>
 
