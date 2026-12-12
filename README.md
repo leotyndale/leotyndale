@@ -370,12 +370,13 @@
 | **[WHO-ITU-WIPO GI-AI4H](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)** | `Participant` | 4 组获批：fgai4h, fgeai, fgai4htgpsy, fgai4htgtm |
 | **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)** | `Participant` | 获批 4 组：fgtida / wg0 / wg1 / wg2 |
 | **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)** | `AIWS Contributor` | AI Work Stream 个人贡献者 |
+| **[VinFuture 国际科学大奖](https://vinfutureprize.org/)** | `Official Nominator` | 300 万美元全球科技大奖官方提名人（剑桥 Sir Richard Friend 署签欢迎函） |
 | **[JMIR 期刊同行评审](https://www.jmir.org/)** | `Peer Reviewer` | ORCID 认证 · 首篇 ms#115313 已交 · JMIR AI (IF 6.1) 评审中 |
 | **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** | `Volunteer Reviewer Pool` | SCI/SCIE 志愿审稿人池 · ORCID 已绑定 |
 | **[JOSS 开源软件期刊](https://joss.theoj.org/)** | `Volunteer Software Reviewer` | Reviewer Pool · GitHub & ORCID 认证 |
 
 <details>
-<summary>展开核验：全部 21 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
+<summary>展开核验：全部 24 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
 
 - **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)**（Coalition for Secure AI (CoSAI · OASIS)） — `WS3 & WS4 Participant` · OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）；RFC #400/#401 建议获作者采纳，#405 独立 Ed25519 复算审计获 Pattern 2 PR 联署邀约
 - **[内容真实性倡议组织（CAI）](https://contentauthenticity.org/)**（Content Authenticity Initiative (CAI)） — `Member` · 正式批准会员 · 公开会员名录（2026-12 获批）
@@ -389,15 +390,18 @@
 - **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)**（ITU-T Focus Group (FG-TIDA)） — `Participant` · fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批
 - **[亚太互联网络政策组（APNIC Policy SIG）](https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)**（APNIC Policy SIG） — `Community Participant` · 亚太区互联网地址资源政策工作组活跃订阅成员（sig-policy@lists.apnic.net）
 - **[亚洲开发银行顾问库（ADB CMS）](https://cms.adb.org/)**（Asian Development Bank (ADB) CMS） — `Registered Individual Consultant` · 在册个人独立顾问（ADB 顾问库，信息技术方向）
+- **[加勒比开发银行顾问库（CDB BRIDGE）](https://bridge.caribank.org/)**（Caribbean Development Bank (CDB) BRIDGE） — `Registered Individual Consultant` · 在册个人独立顾问（加勒比开发银行 BRIDGE 顾问库 #BRIDGE383，数字化转型与 ICT 方向）
 - **[联合国全球市场（UNGM）](https://www.ungm.org/)**（UN Global Marketplace (UNGM)） — `Registered Individual Consultant (Basic Level)` · 在册个人独立顾问（Basic Level · 覆盖 ILO / WIPO / IOM）
 - **[欧盟 Horizon Europe 独立专家库](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)**（EU Funding & Tenders Portal — Horizon Europe） — `Registered Independent Expert Candidate` · 欧盟 Horizon Europe 科研与创新独立专家数据库在册候选专家（未获正式签约评估任务前不列入欧盟合同专家名录）
 - **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)**（GA4GH (Global Alliance for Genomics and Health)） — `Individual Contributor & Work Stream Participant` · Individual Contributor & Work Stream Participant（AI Work Stream）
 - **[国际互联网协会（ISOC）](https://www.internetsociety.org/)**（Internet Society (ISOC)） — `Global Individual Member` · Global Individual Member（Cybersecurity SIG）
 - **[国际研究数据联盟（RDA）& INGSA](https://www.rd-alliance.org/)**（Research Data Alliance (RDA) & INGSA） — `Member` · RDA 个人会员（加入 AI in Research 等 3 个工作组并参与 2026 TAB 治理选举）& 国际政府科学咨询网络（INGSA）会员
+- **[VinFuture 国际科学大奖](https://vinfutureprize.org/)**（VinFuture Prize） — `Official Nominator` · Official Nominator（300 万美元 VinFuture 国际科学大奖官方提名人，评审委员会主席剑桥大学 Sir Richard Henry Friend 爵士署签）
 - **[JMIR 期刊同行评审](https://www.jmir.org/)**（JMIR Publications Peer Reviewer） — `Peer Reviewer` · ORCID 认证审稿人（首篇同行评审 ms#115313 已提交；JMIR AI (IF 6.1) 审稿邀约进行中）
 - **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** — `Volunteer Reviewer Pool` · Volunteer Reviewer Pool（Reviewer Match 审稿人池，ORCID 0009-0009-4583-7780 已绑定）
 - **[JOSS 开源软件期刊](https://joss.theoj.org/)**（JOSS (Journal of Open Source Software)） — `Volunteer Software Reviewer` · Volunteer Software Reviewer（JOSS Reviewer Pool · GitHub & ORCID 认证）
 - **[PREreview 开放预印本评审](https://prereview.org/)**（PREreview） — `ORCID-Verified Open Preprint Reviewer` · ORCID-Verified Open Preprint Reviewer（ORCID 0009-0009-4583-7780）
+- **[罗马尼亚国家科研局 BrainMap 专家库](https://www.brainmap.ro/yunpeng-li)**（Romania UEFISCDI BrainMap） — `Registered Researcher & Scientific Reviewer` · 罗马尼亚国家高教与科研创新署（UEFISCDI）BrainMap 注册研究者与科学评审候选人（UEF-ID: U-2600-075K-0001）
 
 </details>
 
