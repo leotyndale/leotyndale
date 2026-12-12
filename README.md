@@ -13,7 +13,8 @@
 ### Production Kits & Architecture Advisory
 
 - **[Local-First AI Coding 隐私记忆与企业脱敏实战套件](https://tools.imuxuan.com/chat-memory/?utm_source=github&utm_medium=profile&utm_campaign=leotyndale)** — 6 端 IDE 无锁 SQLite 热备份、40+ 确定性密钥/PII 脱敏规则与 SAFE-MCP 企业安全核查表（¥69 / $19）。
-- **[Android / 跨端高并发架构与端侧 AI 排障实战包 & GDE 异步架构体检](https://tools.imuxuan.com/kits/?utm_source=github&utm_medium=profile&utm_campaign=leotyndale)** — APK/AAB 包体诊断器、多分辨率 `dimens`/Compose 生成器、端侧量化矩阵与 48h 脱敏异步架构体检（¥79 / $29 套件；¥999 / $199 体检，严守非竞业边界，不涉足出行/网约车/金融科技领域）。
+- **[Android / 跨端高并发架构与端侧 AI 排障实战包](https://tools.imuxuan.com/kits/android-architecture/?utm_source=github&utm_medium=profile&utm_campaign=leotyndale)** — APK/AAB 包体诊断器、多分辨率 `dimens`/Compose 生成器、Perfetto 卡顿排障 SOP 与端侧量化矩阵（¥79 / $29）。
+- **[B2B 移动端、跨端与端侧 AI 异步架构审计（72h 书面交付）](https://me.imuxuan.com/audit/)** — 面向非竞业研发团队的 72 小时脱敏书面架构诊断、端侧推理优化与 AI Coding SAFE-MCP 合规门控（$999 / $1,499 / $2,000/mo，先核验后结算，严守非竞业边界，不涉足出行/网约车/导航/金融科技领域）。
 
 <table>
   <tr>
