@@ -73,7 +73,7 @@
 
 | 项目 | 核心定位 | 形态与入口 |
 | --- | --- | --- |
-| [chat-memory-mcp](https://github.com/leotyndale/chat-memory-mcp) | 多 IDE 对话历史本地 Rust SQLite FTS5 记忆层 | `Rust · MCP` · [文档](https://github.com/leotyndale/chat-memory-mcp/blob/main/README_CN.md) · [VS Code](https://github.com/leotyndale/chat-memory-vscode) · [JB](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) |
+| [chat-memory-mcp](https://github.com/leotyndale/chat-memory-mcp) | 多 IDE 对话历史本地 Rust SQLite FTS5 记忆层 | `Rust · MCP` · [文档](https://github.com/leotyndale/chat-memory-mcp/blob/main/README_CN.md) · [VS Code](https://github.com/leotyndale/chat-memory-vscode) · [JB](https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-) · [Glama](https://glama.ai/mcp/servers/leotyndale/chat-memory-mcp) |
 | [mental-health-over-refusal-bench](https://github.com/leotyndale/mental-health-over-refusal-bench) | 大模型心理健康过度拒答与反谄媚评测基准 v0.3 | `Python · Benchmark` · [Zenodo DOI](https://doi.org/10.5281/zenodo.24734909) |
 | [mobile-agent-skills](https://github.com/leotyndale/mobile-agent-skills) | Claude Code / Cursor / Codex 移动端 AI 技能库 | `Agent Skills` · [10 项技能](https://github.com/leotyndale/mobile-agent-skills#the-10-production-skills) |
 | [parity-patrol](https://github.com/leotyndale/parity-patrol) | AI 驱动 H5 ↔ Native 跨端视觉一致性巡检引擎 | `Python · VLM` · [中文文档](https://github.com/leotyndale/parity-patrol/blob/main/README_CN.md) |
@@ -82,7 +82,7 @@
 | [dianping-review-exporter](https://github.com/leotyndale/dianping-review-exporter) | Chrome CDP 大众点评评价零依赖导出（108.6万字） | `Python · CDP` · [English](https://github.com/leotyndale/dianping-review-exporter/blob/main/README_EN.md) |
 | [etoile-almanach](https://github.com/leotyndale/etoile-almanach) | 个人米其林与 50 Best 环球美食地图开源模板 | `Live Site` · [年鉴](https://leotyndale.github.io/etoile-almanach/) · [指南](https://me.imuxuan.com/etoile-almanach/guides/) |
 
-#### JetBrains 官方市场插件（[开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) · 6 款已上架 · 累计下载 **61,800+**）
+#### JetBrains 官方市场插件（[开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) · 6 款已上架 · 累计下载 **61,900+**）
 
 | 插件 | 下载 / 版本 | 核心能力 |
 | --- | --- | --- |
@@ -185,13 +185,15 @@
 | **[美国科学促进会（AAAS）](https://www.aaas.org/)** | `Member (Section T)` | 信息计算与通信学部（Section T） |
 | **[美国物理学会（APS）](https://www.aps.org/)** | `Student Member` | 学生会员 |
 | **[美国统计学会（ASA）](https://www.amstat.org/)** | `Member` | 正式会员（至 2027-12） |
+| **[伦敦林奈学会（The Linnean Society of London）](https://www.linnean.org/)** | `Student Associate` | 学生准会员 · 2026-12 获批 |
+| **[ISACA 国际信息系统审计协会](https://www.isaca.org/)** | `Student Member` | 学生会员（China Hong Kong Chapter） |
 | **[中国运筹学会（ORSC）](https://www.orsc.org.cn/)** | `Member` | 正式会员 |
-| **[中国仿真学会（CSF）](http://www.csf-sim.org.cn/)** | `Ordinary Member` | 正式会员（#E549918226M · 有效期至 2027-12-07） |
-| **[中国密码学会（CACR）](https://www.cacrnet.org.cn/)** | `Student Member` | 学生会员 · 2026-12 获批 |
+| **[中国仿真学会（CSF）](http://www.csf-sim.org.cn/)** | `Ordinary Member` | 正式会员 · 有效期至 2027-12-07 |
+| **[中国自动化学会（CAA）](https://www.caa.org.cn/)** | `Student Member` | 学生会员 · 2026-12 获批 |
 | **[中国图象图形学学会（CSIG）](https://www.csig.org.cn/)** | `Ordinary Member` | 普通会员 · 2026-12 获批 |
 | **[中国人工智能学会（CAAI）](https://www.caai.cn/)** | `Student Member` | 4 个专委会（AI 伦理与安全等） |
-| **[中国中文信息学会（CIPS）](https://www.cipsc.org.cn/)** | `Student Member` | 学生会员（#B22S85645 · 有效期至 2027-12-31） |
-| **[音频工程协会（AES）](https://www.aes.org/)** | `Student Member` | 学生会员（#2054801 · 有效期至 2027-12-05） |
+| **[中国中文信息学会（CIPS）](https://www.cipsc.org.cn/)** | `Student Member` | 学生会员 · 有效期至 2027-12-31 |
+| **[音频工程协会（AES）](https://www.aes.org/)** | `Student Member` | 学生会员 · 有效期至 2027-12-05 |
 | **[Python 软件基金会（PSF）](https://www.python.org/psf/)** | `Basic Member` | Basic Member · 2026-12 激活 |
 
 - **技术专著**：**《移动开发架构设计实战》**（电子工业出版社，ISBN `9787121375071` · [豆瓣](https://book.douban.com/subject/34872142/) · [京东](https://item.jd.com/12730926.html) · [Wikidata](https://www.wikidata.org/wiki/Q142387640) · [源码](https://github.com/leotyndale/AppArchitecture) · [勘误](https://blog.imuxuan.com/archives/116) · [培养方案](https://ggw.100xuexi.com/WebSpecF/EnrolDetail.aspx?id=222953) · [百科](https://baike.baidu.com/item/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98)）— 电子工业出版社 · Andy Hunt 力荐 · 河北经贸大学硕士必读书目，获清华大学、北京大学、中国科学院大学、浙江大学等十余所高校图书馆纸本馆藏收录。
@@ -314,32 +316,42 @@
 
 | 学会 / 组织 | 精确头衔 | 核心核验 |
 | --- | --- | --- |
-| **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)** | `WS3 & WS4 Participant` | OASIS CLA · WS3 风险治理 & WS4 Agent |
+| **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)** | `WS3 & WS4 Participant` | OASIS CLA · WS3/WS4（RFC #400/#401 获采纳，#405 审计获联署邀约） |
+| **[内容真实性倡议组织（CAI）](https://contentauthenticity.org/)** | `Member` | 正式批准会员 · 公开会员名录（2026-12 获批） |
+| **[OpenID Foundation（开放身份基金会）](https://openid.net/)** | `Contributor (11 WGs)` | 已签个人贡献者协议 · AAuth / AuthZEN / FAPI / DCP 等 11 组 |
+| **[MLCommons 国际机器学习联盟](https://mlcommons.org/)** | `Contributor (11 WGs)` | ICLA v2.0.0 · AI Risk / Agentic Security / Medical / MLPerf Tiny 等 11 组 |
+| **[OHDSI 观察性健康数据科学与信息学联盟](https://www.ohdsi.org/)** | `Collaborator (4 WGs)` | Psychiatry / NLP / Common Data Model / GenAI 4 个工作组 |
 | **[云安全联盟（CSA）](https://cloudsecurityalliance.org/research/working-groups/ai-safety)** | `Research WG & Open Reviewer` | AI Safety & AARM · v0.4 评审 5 条意见 |
 | **[OpenSSF（Linux 基金会）](https://openssf.org/groups/ai-ml-security/)** | `Working Group Contributor` | AI/ML Security WG & SAFE-MCP SIG |
-| **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)** | `Participant` | W3C WebML · IETF QUIC/TLS/CFRG |
+| **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)** | `Participant & Contributor` | W3C WebML CG · IETF 8 项标准草案作者采纳 & RATS 独立实现者 |
 | **[WHO-ITU-WIPO GI-AI4H](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)** | `Participant` | 4 组获批：fgai4h, fgeai, fgai4htgpsy, fgai4htgtm |
 | **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)** | `Participant` | 获批 4 组：fgtida / wg0 / wg1 / wg2 |
 | **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)** | `AIWS Contributor` | AI Work Stream 个人贡献者 |
-| **[JMIR 期刊同行评审](https://www.jmir.org/)** | `Peer Reviewer` | ORCID 认证 · 首篇 ms#115313 已交 |
+| **[JMIR 期刊同行评审](https://www.jmir.org/)** | `Peer Reviewer` | ORCID 认证 · 首篇 ms#115313 已交 · JMIR AI (IF 6.1) 评审中 |
 | **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** | `Volunteer Reviewer Pool` | SCI/SCIE 志愿审稿人池 · ORCID 已绑定 |
 | **[JOSS 开源软件期刊](https://joss.theoj.org/)** | `Volunteer Software Reviewer` | Reviewer Pool · GitHub & ORCID 认证 |
 
 <details>
-<summary>展开核验：全部 15 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
+<summary>展开核验：全部 21 项国际标准治理、多边机构专家库与开放同行评审全量档案</summary>
 
-- **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)**（Coalition for Secure AI (CoSAI · OASIS)） — `WS3 & WS4 Participant` · OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）
+- **[Coalition for Secure AI (CoSAI)](https://www.coalitionforsecureai.org/)**（Coalition for Secure AI (CoSAI · OASIS)） — `WS3 & WS4 Participant` · OASIS Open Project · 参与 WS3（AI 安全风险治理）与 WS4（Agentic Systems）；RFC #400/#401 建议获作者采纳，#405 独立 Ed25519 复算审计获 Pattern 2 PR 联署邀约
+- **[内容真实性倡议组织（CAI）](https://contentauthenticity.org/)**（Content Authenticity Initiative (CAI)） — `Member` · 正式批准会员 · 公开会员名录（2026-12 获批）
+- **[OpenID Foundation（开放身份基金会）](https://openid.net/)**（OpenID Foundation） — `Individual Contributor (11 WGs)` · 已签个人贡献者协议，开通 AAuth、AuthZEN、FAPI、DCP、eKYC-IDA、IPSIE、RISC 等 11 个工作组
+- **[MLCommons 国际机器学习联盟](https://mlcommons.org/)**（MLCommons） — `Individual Contributor (ICLA v2 · 11 WGs)` · 已签 ICLA v2.0.0，加入 AI Risk & Reliability、Agentic Security、AI Privacy、Medical、MLPerf Tiny 等 11 个工作组
+- **[OHDSI 观察性健康数据科学与信息学联盟](https://www.ohdsi.org/)**（OHDSI (Observational Health Data Sciences and Informatics)） — `Community Collaborator & Workgroup Participant` · Community Collaborator，参与 Psychiatry、NLP、Common Data Model、Generative AI & Analytics in Healthcare 4 个工作组
 - **[云安全联盟（CSA）](https://cloudsecurityalliance.org/research/working-groups/ai-safety)**（Cloud Security Alliance (CSA)） — `Research WG Volunteer Contributor & Open Peer Reviewer` · 参与 AI Safety 与 AARM 工作组；Cyber Defender Models (v0.4) 公开评审已提交 5 条同行意见（2026-12-05）
 - **[OpenSSF（Linux 基金会）](https://openssf.org/groups/ai-ml-security/)**（OpenSSF (Linux Foundation)） — `Working Group Contributor` · Working Group Contributor（AI/ML Security WG & SAFE-MCP SIG）
-- **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)**（W3C WebML CG & IETF QUIC） — `Participant` · W3C Web Machine Learning Community Group & IETF（quic / masque / cfrg / tls / httpbis）
+- **[W3C WebML CG & IETF](https://www.w3.org/community/webmachinelearning/)** — `Participant & Contributor` · W3C Web Machine Learning Community Group（12 月官录迎新 & Built-in AI Evals 审阅）& IETF（8 项 OAuth/HTTPBIS/SCITT/QUIC 标准草案建议获作者采纳；IETF RATS draft-elekula-rats-ai-model-admission-00 独立净室实现者）
 - **[WHO-ITU-WIPO GI-AI4H](https://www.itu.int/en/ITU-T/focusgroups/ai4h/)**（WHO-ITU-WIPO Global Initiative on AI for Health (GI-AI4H)） — `Participant` · 4 个已获批工作组：fgai4h、fgeai、fgai4htgpsy（精神医学）、fgai4htgtm（传统医学）
 - **[国际电联焦点组（ITU-T FG-TIDA）](https://www.itu.int/en/ITU-T/focusgroups/)**（ITU-T Focus Group (FG-TIDA)） — `Participant` · fgtida, fgtidawg0, fgtidawg1, fgtidawg2 全部 4 个工作组获批
 - **[亚太互联网络政策组（APNIC Policy SIG）](https://orbit.apnic.net/postorius/lists/sig-policy.lists.apnic.net/)**（APNIC Policy SIG） — `Community Participant` · 亚太区互联网地址资源政策工作组活跃订阅成员（sig-policy@lists.apnic.net）
 - **[亚洲开发银行顾问库（ADB CMS）](https://cms.adb.org/)**（Asian Development Bank (ADB) CMS） — `Registered Individual Consultant` · 在册个人独立顾问（ADB 顾问库，信息技术方向）
+- **[联合国全球市场（UNGM）](https://www.ungm.org/)**（UN Global Marketplace (UNGM)） — `Registered Individual Consultant (Basic Level)` · 在册个人独立顾问（Basic Level · 覆盖 ILO / WIPO / IOM）
+- **[欧盟 Horizon Europe 独立专家库](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/work-as-an-expert)**（EU Funding & Tenders Portal — Horizon Europe） — `Registered Independent Expert Candidate` · 欧盟 Horizon Europe 科研与创新独立专家数据库在册候选专家（未获正式签约评估任务前不列入欧盟合同专家名录）
 - **[全球基因组学与健康联盟（GA4GH）](https://www.ga4gh.org/what-we-do/work-streams/)**（GA4GH (Global Alliance for Genomics and Health)） — `Individual Contributor & Work Stream Participant` · Individual Contributor & Work Stream Participant（AI Work Stream）
 - **[国际互联网协会（ISOC）](https://www.internetsociety.org/)**（Internet Society (ISOC)） — `Global Individual Member` · Global Individual Member（Cybersecurity SIG）
-- **[国际研究数据联盟（RDA）& INGSA](https://www.rd-alliance.org/)**（Research Data Alliance (RDA) & INGSA） — `Member` · RDA 个人会员（加入 AI in Research 等 3 个工作组）& 国际政府科学咨询网络（INGSA）会员
-- **[JMIR 期刊同行评审](https://www.jmir.org/)**（JMIR Publications Peer Reviewer） — `Peer Reviewer` · ORCID 认证审稿人（首篇同行评审 ms#115313 已提交）
+- **[国际研究数据联盟（RDA）& INGSA](https://www.rd-alliance.org/)**（Research Data Alliance (RDA) & INGSA） — `Member` · RDA 个人会员（加入 AI in Research 等 3 个工作组并参与 2026 TAB 治理选举）& 国际政府科学咨询网络（INGSA）会员
+- **[JMIR 期刊同行评审](https://www.jmir.org/)**（JMIR Publications Peer Reviewer） — `Peer Reviewer` · ORCID 认证审稿人（首篇同行评审 ms#115313 已提交；JMIR AI (IF 6.1) 审稿邀约进行中）
 - **[PeerJ & PeerJ Computer Science](https://peerj.com/reviewer-match)** — `Volunteer Reviewer Pool` · Volunteer Reviewer Pool（Reviewer Match 审稿人池，ORCID 0009-0009-4583-7780 已绑定）
 - **[JOSS 开源软件期刊](https://joss.theoj.org/)**（JOSS (Journal of Open Source Software)） — `Volunteer Software Reviewer` · Volunteer Software Reviewer（JOSS Reviewer Pool · GitHub & ORCID 认证）
 - **[PREreview 开放预印本评审](https://prereview.org/)**（PREreview） — `ORCID-Verified Open Preprint Reviewer` · ORCID-Verified Open Preprint Reviewer（ORCID 0009-0009-4583-7780）
@@ -390,7 +402,7 @@
 
 - **[沐暄公益网（imuxuan.com）](https://imuxuan.com/)** — 创立于 2009 年的原创文学与公益文学社区，持续承载诗歌、散文、小说、意识流与环球游记创作交流。
 - **[ForDeer 技术博客（blog.imuxuan.com）](https://blog.imuxuan.com/)** — 个人技术与文学博客“林鹿，沧海寻珠”，分享 Android / 跨端架构设计、Java/Kotlin 实战与《移动开发架构设计实战》勘误。
-- **[Imuxuan DevTools（tools.imuxuan.com）](https://tools.imuxuan.com/)** — 134 个零上传、纯浏览器端运行的开发者与 AI 工具专题页（含 42 个大模型显存测算专页、JSON 转 Kotlin/TS、WebP、CIDR 与 SaaS 测算等）。
+- **[Imuxuan DevTools（tools.imuxuan.com）](https://tools.imuxuan.com/)** — 141 个零上传、纯浏览器端运行的开发者与 AI 工具专题页（含 42 个大模型显存测算专页、JSON 转 Kotlin/TS、WebP、CIDR 与 SaaS 测算等）。
 
 </details>
 
